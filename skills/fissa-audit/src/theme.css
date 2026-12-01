@@ -1,0 +1,84 @@
+/* Fissa walkthrough — brand tokens, from Brand Book v1.0 (brand/fissa-brand-book.webp).
+   Palette: Lime #D9FF3F (accent, CTAs, highlights) · Black #0B0B0B (primary background, strong contrast)
+   · Off White #F7F7F7 (sections, UI, cards) · Grey #A3A3A3 (secondary text, borders, icons).
+   Type: Satoshi in the brand book. Fontshare is not reachable from the build container and Satoshi is
+   not on Google Fonts, so Figtree (closest geometric match on Google Fonts) stands in until the Satoshi
+   woff2 files are added to brand/fonts/ and inlined by build.mjs.
+   Layout concept: black brand bands (top bar, cover) frame a calm off-white working surface; lime is
+   used only for actions, highlights and the revenue lane, never for running text on light grounds. */
+:root {
+  --lime: #d9ff3f;
+  --lime-ink: #0b0b0b;           /* text on lime, always black */
+  --black: #0b0b0b;
+  --offwhite: #f7f7f7;
+
+  --bg: #f7f7f7;
+  --surface: #ffffff;
+  --surface-2: #efefef;
+  --ink: #0b0b0b;
+  --ink-2: #4a4a4a;
+  --ink-3: #666666;            /* ≥ 5:1 on off-white (was #737373, 4.43:1) */
+  --line: #e3e3e3;
+
+  --accent: var(--lime);         /* filled actions: buttons, pressed toggles */
+  --accent-ink: var(--lime-ink);
+  --accent-soft: #f3ffc9;        /* "after" panels, quick-win zone */
+  --accent-line: #a9cc1c;        /* lime-family border that stays visible on light grounds */
+  --focus: #0b0b0b;
+
+  --g-revenue: var(--lime);
+  --g-cost: #8a8a8a;           /* brand grey darkened for ≥ 3:1 on white */
+  --g-other: #0b0b0b;
+  --dot-stroke: #0b0b0b;
+
+  --heat-hot: #c0392b; --heat-hot-soft: #fbe6e3;      /* bottlenecks: semantic, never lime */
+  --heat-warm: #b26b00; --heat-warm-soft: #f8ecd6;
+  --good: #1f7a3d;
+  --warn: #9a5b00;
+  --bad: #b3261e;
+
+  --display: 'Satoshi', 'Figtree', system-ui, sans-serif;
+  --body: 'Satoshi', 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --step--2: 0.6875rem;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2.25rem;
+  --step-4: clamp(2.75rem, 8vw, 6rem);
+  /* spacing scale — use only these */
+  --sp-1: 2px; --sp-2: 4px; --sp-3: 6px; --sp-4: 8px; --sp-5: 12px; --sp-6: 16px;
+  --sp-7: 20px; --sp-8: 24px; --sp-9: 32px; --sp-10: 48px; --sp-11: 64px;
+  /* radii */
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-pill: 999px;
+  --radius: var(--r-md);
+  --hit: 32px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);        /* UI enter/exit, press feedback */
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);    /* on-screen movement (re-rank) */                 /* minimum control height */
+  --shell: 1180px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b0b0b; --surface: #141414; --surface-2: #1c1c1c; --ink: #f7f7f7; --ink-2: #c4c4c4; --ink-3: #a3a3a3; --line: #262626;
+    --accent-soft: #232b07; --accent-line: #d9ff3f; --focus: #d9ff3f;
+    --g-cost: #8a8a8a; --g-other: #f7f7f7; --dot-stroke: #0b0b0b;
+    --good: #5cc27f; --warn: #e5a13a; --bad: #f07167; color-scheme: dark;
+    --heat-hot: #f07167; --heat-hot-soft: #3a1714; --heat-warm: #e5a13a; --heat-warm-soft: #33260d;
+  }
+}
+:root[data-theme="dark"] {
+  --heat-hot: #f07167; --heat-hot-soft: #3a1714; --heat-warm: #e5a13a; --heat-warm-soft: #33260d;
+  --bg: #0b0b0b; --surface: #141414; --surface-2: #1c1c1c; --ink: #f7f7f7; --ink-2: #c4c4c4; --ink-3: #a3a3a3; --line: #262626;
+  --accent-soft: #232b07; --accent-line: #d9ff3f; --focus: #d9ff3f;
+  --g-cost: #8a8a8a; --g-other: #f7f7f7; --dot-stroke: #0b0b0b;
+  --good: #5cc27f; --warn: #e5a13a; --bad: #f07167; color-scheme: dark;
+}
+
+/* Black brand bands (top bar, cover): always dark, whatever the viewer theme. */
+.band, .topbar {
+  --bg: #0b0b0b; --surface: #141414; --surface-2: #1c1c1c; --ink: #f7f7f7; --ink-2: #c4c4c4; --ink-3: #a3a3a3;
+  --line: #262626; --g-other: #f7f7f7; --g-cost: #8a8a8a; --focus: #d9ff3f; --band-bg: #0b0b0b;
+}
+:root { --band-bg: #0b0b0b; }

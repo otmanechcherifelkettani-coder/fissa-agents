@@ -14,6 +14,7 @@ One paragraph: who the client is and what problem these agents solve for them.
 
 | Folder | Contents |
 |---|---|
+| [`audit/`](audit/) | Audit data and built page, from `skills/fissa-audit` |
 | [`knowledge/`](knowledge/) | Client facts shared by all agents |
 | [`docs/`](docs/) | Briefs, specs, decisions |
 | [`agents/`](agents/) | One folder per agent |

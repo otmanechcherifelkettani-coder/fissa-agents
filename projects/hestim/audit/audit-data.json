@@ -1,0 +1,5390 @@
+{
+  "meta": {
+    "company": "HESTIM",
+    "slug": "hestim",
+    "date": "2026-11-26",
+    "website": "https://www.hestim.ma",
+    "city": "Casablanca",
+    "sector": {
+      "fr": "Enseignement supérieur privé — ingénierie & management",
+      "en": "Private higher education — engineering & management"
+    },
+    "scope": {
+      "fr": "HESTIM Engineering & Business School, campus Ghandi et Stendhal (Casablanca)",
+      "en": "HESTIM Engineering & Business School, Ghandi and Stendhal campuses (Casablanca)"
+    },
+    "oneLiner": {
+      "fr": "École privée reconnue par l'État depuis 20 ans : ingénieurs, managers et docteurs, en temps plein et en temps aménagé.",
+      "en": "State-recognised private school for 20 years: engineers, managers and PhDs, full-time and part-time."
+    },
+    "currency": "MAD",
+    "defaultLang": "fr"
+  },
+  "assumptions": {
+    "loadedHourlyCost": 110,
+    "workingWeeks": 46,
+    "gateBlockAt": 1,
+    "confidence": {
+      "fact": 1,
+      "inferred": 0.7,
+      "assumed": 0.4
+    },
+    "notes": {
+      "fr": "Effectif étudiant non publié : estimations basées sur ~1 200 étudiants (à confirmer pendant l'appel).",
+      "en": "Student numbers are not published: estimates assume ~1,200 students (confirm on the call)."
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "hestim.ma — accueil (chiffres clés, programmes, FAQ, contact)",
+      "url": "https://www.hestim.ma/en",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s2",
+      "title": "hestim.ma — À propos (fondateur, campus)",
+      "url": "https://www.hestim.ma/en/a-propos-de-nous",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s3",
+      "title": "hestim.ma — Gouvernance (organigramme, conseils)",
+      "url": "https://www.hestim.ma/en/gouvernance",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "title": "hestim.ma — Article « frais de scolarité » (12/08/2026)",
+      "url": "https://www.hestim.ma/en/blog/hestim-news-10/quels-sont-les-frais-de-scolarite-dune-ecole-dingenieurs-ou-de-management-au-maroc-24",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s5",
+      "title": "hestim.ma — Career Center",
+      "url": "https://www.hestim.ma/en/career-center",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s6",
+      "title": "hestim.ma — Recruter nos talents (calendrier des stages)",
+      "url": "https://www.hestim.ma/en/recrutement",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s7",
+      "title": "Portail de candidature HESTIM (Odoo)",
+      "url": "https://candidature.hestim.ma/portal_com",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s8",
+      "title": "hestim.ma — Portail étudiant / enseignant",
+      "url": "https://www.hestim.ma/en/portail",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s9",
+      "title": "hestim.ma — Politique de confidentialité",
+      "url": "https://www.hestim.ma/en/privacy",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s10",
+      "title": "hestim.ma — CEDoc, campagne doctorale 2026-2027",
+      "url": "https://www.hestim.ma/en/cedoc",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s11",
+      "title": "hestim.ma — Former vos collaborateurs (HESTIM Executive)",
+      "url": "https://www.hestim.ma/en/former-vos-collaborateurs",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s12",
+      "title": "hestim.ma — Ouverture internationale & partenariats académiques",
+      "url": "https://www.hestim.ma/en/ouverture-internationale-1",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s13",
+      "title": "Wikipedia — HESTIM Engineering and Business School",
+      "url": "https://en.wikipedia.org/wiki/HESTIM_Engineering_and_Business_School",
+      "kind": "press",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s14",
+      "title": "MBA.ma — Master QHSE (HESTIM)",
+      "url": "https://www.mba.ma/masters/803833-master-en-qualite-hygiene-securite-energie-environnement-hestim",
+      "kind": "review",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s15",
+      "title": "MBA.ma — Licence pro Management et Gestion des Organisations (HESTIM)",
+      "url": "https://www.mba.ma/licences-professionnelles/803361-licence-professionnelle-en-management-et-gestion-des-organisations-hestim",
+      "kind": "review",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s16",
+      "title": "ijob.ma — Offres HESTIM marketing & enseignement (23/07/2026)",
+      "url": "https://ijob.ma/emploi/hestim-propose-des-offres-demploi-et-stages-pre-embauche-a-casablanca/",
+      "kind": "job-ad",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s17",
+      "title": "dreamjob.ma — HESTIM recrute Chargée de planification et Chargé(e) des relations internationales (01/09/2026)",
+      "url": "https://www.dreamjob.ma/emploi/nouvelles-opportunites-ouvertes-chez-hestim-a-casablanca/",
+      "kind": "job-ad",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s18",
+      "title": "EUROSCI — profil HESTIM",
+      "url": "https://www.eurosci.net/universities/hestim-engineering-and-business-school",
+      "kind": "other",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s19",
+      "title": "SenCampus — HESTIM Maroc (recrutement d'étudiants au Sénégal)",
+      "url": "https://www.sencampus.com/ecoles/hestim-maroc-engineering-business-school",
+      "kind": "other",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s20",
+      "title": "ZoomInfo / Arounddeal — tranches d'effectif",
+      "url": "https://www.zoominfo.com/c/hestim/372758935",
+      "kind": "other",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s21",
+      "title": "hestim.ma — Cellule d'écoute",
+      "url": "https://www.hestim.ma/en/cellule-d-ecoute",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s22",
+      "title": "alumni.hestim.ma — plateforme alumni",
+      "url": "https://alumni.hestim.ma/",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s23",
+      "title": "engineering-school.hestim.ma / business-school.hestim.ma — pages écoles",
+      "url": "https://engineering-school.hestim.ma/",
+      "kind": "website",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "snapshot": {
+    "callouts": [
+      {
+        "text": {
+          "fr": "Votre politique de confidentialité cite la loi 09-08 mais le numéro d'autorisation CNDP est resté vide.",
+          "en": "Your privacy policy cites law 09-08 but the CNDP authorisation number is blank."
+        },
+        "badge": "fact",
+        "source": "s9"
+      },
+      {
+        "text": {
+          "fr": "La page « Former vos collaborateurs » annonce un catalogue entreprises « bientôt disponible ».",
+          "en": "The 'Train your teams' page announces a company catalogue 'coming soon'."
+        },
+        "badge": "fact",
+        "source": "s11"
+      },
+      {
+        "text": {
+          "fr": "Les frais ne sont pas publiés : chaque candidat doit être rappelé par un conseiller pour les connaître.",
+          "en": "Fees are not published: every candidate must be called back by an advisor to learn them."
+        },
+        "badge": "fact",
+        "source": "s4"
+      }
+    ],
+    "headline": {
+      "fr": "Deux écoles, trois cycles, deux campus : beaucoup de flux étudiants à orchestrer.",
+      "en": "Two schools, three degree tracks, two campuses: a lot of student flows to orchestrate."
+    },
+    "keyFigures": [
+      {
+        "label": {
+          "fr": "Lauréats depuis la création",
+          "en": "Graduates since founding"
+        },
+        "value": "4 600+",
+        "badge": "fact",
+        "source": "s1"
+      },
+      {
+        "label": {
+          "fr": "Insertion en moins de 3 mois",
+          "en": "Placed within 3 months"
+        },
+        "value": "90 %",
+        "badge": "fact",
+        "source": "s1"
+      },
+      {
+        "label": {
+          "fr": "Partenariats entreprises & institutions",
+          "en": "Company & institution partnerships"
+        },
+        "value": "90+",
+        "badge": "fact",
+        "source": "s1"
+      },
+      {
+        "label": {
+          "fr": "Création",
+          "en": "Founded"
+        },
+        "value": 2006,
+        "badge": "fact",
+        "source": "s13"
+      },
+      {
+        "label": {
+          "fr": "Surface des 2 campus",
+          "en": "Area of the 2 campuses"
+        },
+        "value": "5 100 m²",
+        "badge": "fact",
+        "source": "s2"
+      },
+      {
+        "label": {
+          "fr": "Effectif salarié",
+          "en": "Staff"
+        },
+        "value": "51–200",
+        "badge": "assumed",
+        "source": "s20",
+        "reason": "third-party estimate bands disagree (11–50 vs 51–200)"
+      }
+    ],
+    "domains": [
+      {
+        "id": "offer",
+        "label": {
+          "fr": "Offre",
+          "en": "Offer"
+        },
+        "findings": [
+          {
+            "w": "what",
+            "text": {
+              "fr": "École d'ingénieurs (informatique & IA, génie civil, industriel & logistique), Business School (licence, Grande École, master d'État), doctorat accrédité.",
+              "en": "Engineering school (computing & AI, civil, industrial & logistics), business school (bachelor, Grande École, state master), accredited doctorate."
+            },
+            "badge": "fact",
+            "source": "s1"
+          },
+          {
+            "w": "how",
+            "text": {
+              "fr": "Temps plein, temps aménagé pour les actifs et Executive Masters.",
+              "en": "Full-time, part-time for working professionals, and executive masters."
+            },
+            "badge": "fact",
+            "source": "s1"
+          },
+          {
+            "w": "why",
+            "text": {
+              "fr": "Diplômes d'État, membre AACSB, doubles diplômes avec des écoles françaises.",
+              "en": "State diplomas, AACSB member, dual degrees with French schools."
+            },
+            "badge": "fact",
+            "source": "s12"
+          }
+        ]
+      },
+      {
+        "id": "demand",
+        "label": {
+          "fr": "Demande",
+          "en": "Demand"
+        },
+        "findings": [
+          {
+            "w": "what",
+            "text": {
+              "fr": "Bacheliers, Bac+2/+3 en admission parallèle, professionnels en formation continue.",
+              "en": "High-school graduates, Bac+2/+3 parallel entry, professionals in continuing education."
+            },
+            "badge": "fact",
+            "source": "s7"
+          },
+          {
+            "w": "where",
+            "text": {
+              "fr": "Maroc et Afrique subsaharienne (présence sur SenCampus au Sénégal).",
+              "en": "Morocco and sub-Saharan Africa (listed on SenCampus, Senegal)."
+            },
+            "badge": "fact",
+            "source": "s19"
+          },
+          {
+            "w": "how",
+            "text": {
+              "fr": "Candidature en ligne sur un portail Odoo ; les frais sont donnés au téléphone par un conseiller.",
+              "en": "Online application on an Odoo portal; fees are given by phone by an advisor."
+            },
+            "badge": "fact",
+            "source": "s4"
+          }
+        ]
+      },
+      {
+        "id": "financials",
+        "label": {
+          "fr": "Finances",
+          "en": "Financials"
+        },
+        "findings": [
+          {
+            "w": "what",
+            "text": {
+              "fr": "Revenu principal : frais de scolarité. Exemples publiés par des tiers : 30 000 à 80 000 DH par programme en temps aménagé.",
+              "en": "Main revenue: tuition. Third-party examples: 30,000 to 80,000 DH per part-time programme."
+            },
+            "badge": "fact",
+            "source": "s14"
+          },
+          {
+            "w": "how",
+            "text": {
+              "fr": "Chiffre d'affaires et effectif étudiant non publiés.",
+              "en": "Revenue and student numbers are not published."
+            },
+            "badge": "fact",
+            "source": "s4"
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "label": {
+          "fr": "Opérations",
+          "en": "Operations"
+        },
+        "findings": [
+          {
+            "w": "where",
+            "text": {
+              "fr": "Deux campus voisins à Casablanca (Ghandi, Stendhal) : 5 100 m², 900 m² de laboratoires.",
+              "en": "Two neighbouring campuses in Casablanca (Ghandi, Stendhal): 5,100 m², 900 m² of labs."
+            },
+            "badge": "fact",
+            "source": "s2"
+          },
+          {
+            "w": "how",
+            "text": {
+              "fr": "Site, candidatures et portails étudiant / enseignant sur Odoo.",
+              "en": "Website, applications and student / teacher portals on Odoo."
+            },
+            "badge": "fact",
+            "source": "s7"
+          },
+          {
+            "w": "when",
+            "text": {
+              "fr": "Un stage chaque année : mai-juillet, PFE de février à juillet.",
+              "en": "An internship every year: May-July, final project February-July."
+            },
+            "badge": "fact",
+            "source": "s6"
+          }
+        ]
+      },
+      {
+        "id": "legal",
+        "label": {
+          "fr": "Juridique",
+          "en": "Legal"
+        },
+        "findings": [
+          {
+            "w": "what",
+            "text": {
+              "fr": "Établissement reconnu par l'État ; instances selon le décret 2-09-717 ; doctorat accrédité en octobre 2026.",
+              "en": "State-recognised; governance bodies under Decree 2-09-717; doctorate accredited October 2026."
+            },
+            "badge": "fact",
+            "source": "s3"
+          },
+          {
+            "w": "why",
+            "text": {
+              "fr": "La politique de confidentialité cite la loi 09-08 mais laisse le numéro CNDP vide.",
+              "en": "The privacy policy cites law 09-08 but leaves the CNDP number blank."
+            },
+            "badge": "fact",
+            "source": "s9"
+          }
+        ]
+      },
+      {
+        "id": "marketing",
+        "label": {
+          "fr": "Marketing",
+          "en": "Marketing"
+        },
+        "findings": [
+          {
+            "w": "how",
+            "text": {
+              "fr": "5 réseaux sociaux animés par l'équipe Marketing, renforcée par des stagiaires.",
+              "en": "5 social networks run by the marketing team, reinforced by interns."
+            },
+            "badge": "fact",
+            "source": "s16"
+          },
+          {
+            "w": "how",
+            "text": {
+              "fr": "Un formulaire de rappel par un conseiller sur chaque page du site.",
+              "en": "An advisor-callback form on every page of the site."
+            },
+            "badge": "fact",
+            "source": "s1"
+          },
+          {
+            "w": "why",
+            "text": {
+              "fr": "Messages clés : reconnaissance par l'État, AACSB, 90 % d'insertion.",
+              "en": "Key messages: state recognition, AACSB, 90% placement."
+            },
+            "badge": "fact",
+            "source": "s1"
+          }
+        ]
+      }
+    ]
+  },
+  "org": {
+    "entities": [
+      {
+        "name": "HESTIM Engineering & Business School",
+        "role": {
+          "fr": "Établissement d'enseignement supérieur privé",
+          "en": "Private higher-education institution"
+        },
+        "badge": "fact",
+        "source": "s2"
+      }
+    ],
+    "functions": [
+      {
+        "id": "F1",
+        "name": {
+          "fr": "Direction générale",
+          "en": "General management"
+        },
+        "lead": "Abdelilah Bennis",
+        "teams": [
+          {
+            "name": {
+              "fr": "Direction",
+              "en": "Leadership"
+            },
+            "roles": [
+              "Fondateur & Directeur général",
+              "Chargée de projets stratégiques",
+              "Responsable Qualité & RSE"
+            ],
+            "badge": "fact",
+            "source": "s3"
+          }
+        ]
+      },
+      {
+        "id": "F2",
+        "name": {
+          "fr": "Administratif & financier",
+          "en": "Administration & finance"
+        },
+        "lead": "Fatima Zohra Rtel Bennani",
+        "teams": [
+          {
+            "name": {
+              "fr": "Finance",
+              "en": "Finance"
+            },
+            "roles": [
+              "Directrice administrative et financière"
+            ],
+            "badge": "fact",
+            "source": "s3"
+          },
+          {
+            "name": {
+              "fr": "Scolarité",
+              "en": "Registrar"
+            },
+            "roles": [
+              "Gestionnaires de scolarité"
+            ],
+            "badge": "inferred",
+            "reason": "student records and certificates must be handled"
+          }
+        ]
+      },
+      {
+        "id": "F3",
+        "name": {
+          "fr": "Affaires académiques & ingénierie",
+          "en": "Academic affairs & engineering"
+        },
+        "teams": [
+          {
+            "name": {
+              "fr": "Planification",
+              "en": "Scheduling"
+            },
+            "roles": [
+              "Chargée de planification"
+            ],
+            "badge": "fact",
+            "source": "s17"
+          },
+          {
+            "name": {
+              "fr": "Corps enseignant",
+              "en": "Faculty"
+            },
+            "roles": [
+              "Professeurs permanents",
+              "Vacataires"
+            ],
+            "badge": "inferred",
+            "source": "s16"
+          }
+        ]
+      },
+      {
+        "id": "F4",
+        "name": {
+          "fr": "Business School",
+          "en": "Business School"
+        },
+        "lead": "Mounia El Aatchi",
+        "teams": [
+          {
+            "name": {
+              "fr": "Programmes management",
+              "en": "Management programmes"
+            },
+            "roles": [
+              "Coordination des filières"
+            ],
+            "badge": "inferred",
+            "source": "s3"
+          }
+        ]
+      },
+      {
+        "id": "F5",
+        "name": {
+          "fr": "Développement",
+          "en": "Development"
+        },
+        "lead": "Amine Bennis",
+        "teams": [
+          {
+            "name": {
+              "fr": "Marketing & communication",
+              "en": "Marketing & communication"
+            },
+            "roles": [
+              "Équipe Marketing"
+            ],
+            "badge": "fact",
+            "source": "s16"
+          },
+          {
+            "name": {
+              "fr": "Admissions & orientation",
+              "en": "Admissions & guidance"
+            },
+            "roles": [
+              "Conseillers d'orientation"
+            ],
+            "badge": "fact",
+            "source": "s1"
+          },
+          {
+            "name": {
+              "fr": "Career Center",
+              "en": "Career Center"
+            },
+            "roles": [
+              "Relations entreprises"
+            ],
+            "badge": "fact",
+            "source": "s5"
+          },
+          {
+            "name": {
+              "fr": "Relations internationales",
+              "en": "International relations"
+            },
+            "roles": [
+              "Chargé(e) des relations internationales"
+            ],
+            "badge": "fact",
+            "source": "s17"
+          }
+        ]
+      },
+      {
+        "id": "F6",
+        "name": {
+          "fr": "Recherche (CERIM)",
+          "en": "Research (CERIM)"
+        },
+        "lead": "Saïda Haidrar",
+        "teams": [
+          {
+            "name": {
+              "fr": "CEDoc",
+              "en": "Doctoral centre"
+            },
+            "roles": [
+              "Directeurs de thèse",
+              "Doctorants"
+            ],
+            "badge": "fact",
+            "source": "s10"
+          }
+        ]
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "R1",
+      "group": "revenue",
+      "name": {
+        "fr": "Marketing & attraction des candidats",
+        "en": "Marketing & candidate attraction"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R2",
+      "group": "revenue",
+      "name": {
+        "fr": "Admissions & inscriptions",
+        "en": "Admissions & enrolment"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R3",
+      "group": "revenue",
+      "name": {
+        "fr": "Frais, bourses & recouvrement",
+        "en": "Fees, scholarships & collections"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R4",
+      "group": "revenue",
+      "name": {
+        "fr": "Enseignement & vie de la promotion",
+        "en": "Teaching delivery"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R5",
+      "group": "revenue",
+      "name": {
+        "fr": "Examens, notes & diplômes",
+        "en": "Exams, grades & diplomas"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R6",
+      "group": "revenue",
+      "name": {
+        "fr": "Stages & insertion",
+        "en": "Internships & careers"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R7",
+      "group": "revenue",
+      "name": {
+        "fr": "Formation continue & Executive",
+        "en": "Continuing & executive education"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R8",
+      "group": "revenue",
+      "name": {
+        "fr": "Accompagnement, rétention & alumni",
+        "en": "Student support, retention & alumni"
+      },
+      "status": "present"
+    },
+    {
+      "id": "R9",
+      "group": "revenue",
+      "name": {
+        "fr": "Offre & programmes",
+        "en": "Programme portfolio"
+      },
+      "status": "present"
+    },
+    {
+      "id": "C1",
+      "group": "cost",
+      "name": {
+        "fr": "Corps enseignant & RH",
+        "en": "Faculty & HR"
+      },
+      "status": "present"
+    },
+    {
+      "id": "C2",
+      "group": "cost",
+      "name": {
+        "fr": "Finance & comptabilité",
+        "en": "Finance & accounting"
+      },
+      "status": "present"
+    },
+    {
+      "id": "C3",
+      "group": "cost",
+      "name": {
+        "fr": "Campus, salles & laboratoires",
+        "en": "Campus, rooms & labs"
+      },
+      "status": "present"
+    },
+    {
+      "id": "C4",
+      "group": "cost",
+      "name": {
+        "fr": "Informatique & outils",
+        "en": "IT & tools"
+      },
+      "status": "present"
+    },
+    {
+      "id": "O1",
+      "group": "other",
+      "name": {
+        "fr": "Accréditation & conformité",
+        "en": "Accreditation & compliance"
+      },
+      "status": "present"
+    },
+    {
+      "id": "O2",
+      "group": "other",
+      "name": {
+        "fr": "Qualité, RSE & gouvernance",
+        "en": "Quality, CSR & governance"
+      },
+      "status": "present"
+    },
+    {
+      "id": "O3",
+      "group": "other",
+      "name": {
+        "fr": "Recherche & international",
+        "en": "Research & international"
+      },
+      "status": "present"
+    }
+  ],
+  "processes": [
+    {
+      "id": "P01",
+      "name": {
+        "fr": "Production de contenus & réseaux sociaux",
+        "en": "Content production & social media"
+      },
+      "category": "R1",
+      "trigger": {
+        "fr": "Événement, rentrée, campagne",
+        "en": "Event, intake, campaign"
+      },
+      "steps": [
+        {
+          "fr": "Photographier, filmer, interviewer",
+          "en": "Shoot photos, video, interviews"
+        },
+        {
+          "fr": "Monter sur Canva / CapCut",
+          "en": "Edit in Canva / CapCut"
+        },
+        {
+          "fr": "Publier sur 5 réseaux",
+          "en": "Publish on 5 networks"
+        },
+        {
+          "fr": "Modérer les commentaires",
+          "en": "Moderate comments"
+        }
+      ],
+      "owner": "Équipe Marketing (dont stagiaires)",
+      "systems": [
+        "Canva",
+        "CapCut",
+        "Facebook",
+        "Instagram",
+        "LinkedIn",
+        "TikTok",
+        "YouTube",
+        "Supabase (données marketing)"
+      ],
+      "badge": "fact",
+      "source": "s16",
+      "volume": {
+        "text": {
+          "fr": "5 réseaux animés en continu",
+          "en": "5 networks run continuously"
+        },
+        "badge": "fact",
+        "source": "s16"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 30,
+          "badge": "assumed",
+          "reason": "2 interns + 1 staff, part of their time"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "Offre de stage : produire, publier, modérer sur Facebook, Instagram, LinkedIn, TikTok, YouTube",
+            "en": "Internship ad: produce, publish, moderate on Facebook, Instagram, LinkedIn, TikTok, YouTube"
+          },
+          "badge": "fact",
+          "source": "s16"
+        },
+        {
+          "text": {
+            "fr": "Intérêt exprimé pendant l'appel : une compétence IA qui collecte les informations et génère les contenus, et le GEO (visibilité dans les réponses des IA)",
+            "en": "Interest raised on the call: an AI skill that gathers inputs and generates content, and GEO (visibility in AI answers)"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ],
+      "upstream": [],
+      "downstream": [
+        "P02"
+      ]
+    },
+    {
+      "id": "P02",
+      "name": {
+        "fr": "Captation des demandes & rappel par un conseiller",
+        "en": "Lead capture & advisor callback"
+      },
+      "category": "R1",
+      "trigger": {
+        "fr": "Formulaire, appel, chat ou message WhatsApp",
+        "en": "Form, call, chat or WhatsApp message"
+      },
+      "steps": [
+        {
+          "fr": "Recevoir la demande (site, téléphone, chat)",
+          "en": "Receive request (site, phone, chat)"
+        },
+        {
+          "fr": "Qualifier niveau et filière",
+          "en": "Qualify level and track"
+        },
+        {
+          "fr": "Rappeler et comprendre le projet",
+          "en": "Call back and understand the plan"
+        },
+        {
+          "fr": "Relancer jusqu'à la candidature",
+          "en": "Follow up until application"
+        }
+      ],
+      "owner": "Conseillers d'orientation (Développement)",
+      "systems": [
+        "Odoo (formulaires site)",
+        "Téléphone",
+        "Chat"
+      ],
+      "badge": "fact",
+      "source": "s1",
+      "volume": {
+        "text": {
+          "fr": "Formulaire « un conseiller vous rappelle » sur chaque page",
+          "en": "'An advisor will call you back' form on every page"
+        },
+        "badge": "fact",
+        "source": "s1"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 12.5,
+          "badge": "client",
+          "source": "client-call",
+          "reason": "sized « Moins » on the call 27/11/2026: ×0.5 of our ~50 leads/week × 30 min"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 140000,
+          "badge": "client",
+          "source": "client-call",
+          "reason": "sized « Moins » on the call: ×0.5 of +2 pts lead→enrolment on ~400 enrolments/yr ≈ 8 students × ~50k fee × 70% margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 4,
+        "aiFit": 5,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 90000,
+        "runCostYear": 25000,
+        "buildWeeks": 5
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "Les frais ne sont pas publiés : chaque candidat doit être rappelé pour les obtenir",
+            "en": "Fees are not published: every candidate must be called back to get them"
+          },
+          "badge": "fact",
+          "source": "s4"
+        },
+        {
+          "text": {
+            "fr": "Admissions citées comme point de douleur ; « chatbot d'admission » classé n°3 des solutions discutées ; priorité « Moyenne » sur la demande & le rappel",
+            "en": "Admissions named as a pain point; 'admission chatbot' ranked #3 of the solutions discussed; priority 'Medium' on lead capture & callback"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ],
+      "upstream": [
+        "P01",
+        "P03"
+      ],
+      "downstream": [
+        "P05"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": {
+        "fr": "Salons, portes ouvertes & événements",
+        "en": "Fairs, open days & events"
+      },
+      "category": "R1",
+      "trigger": {
+        "fr": "Calendrier des salons et événements",
+        "en": "Fair and event calendar"
+      },
+      "steps": [
+        {
+          "fr": "Réserver stand ou salle",
+          "en": "Book stand or room"
+        },
+        {
+          "fr": "Préparer supports et inscriptions",
+          "en": "Prepare material and sign-ups"
+        },
+        {
+          "fr": "Collecter les contacts",
+          "en": "Collect contacts"
+        },
+        {
+          "fr": "Saisir les contacts",
+          "en": "Key in contacts"
+        }
+      ],
+      "owner": "Développement / Marketing",
+      "systems": [
+        "Formulaires",
+        "Excel"
+      ],
+      "badge": "inferred",
+      "source": "s1",
+      "volume": {
+        "text": {
+          "fr": "Conférences (« L'aube de l'IA »), forums, journées",
+          "en": "Conferences ('The Dawn of AI'), forums, open days"
+        },
+        "badge": "fact",
+        "source": "s1"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "event weeks averaged over the year"
+        },
+        "automatableShare": {
+          "value": 0.2,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 50000,
+          "badge": "assumed",
+          "reason": "1–2 extra enrolments × ~35k margin"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 25000,
+        "runCostYear": 5000,
+        "buildWeeks": 2
+      }
+    },
+    {
+      "id": "P04",
+      "name": {
+        "fr": "Recrutement d'étudiants internationaux",
+        "en": "International student recruitment"
+      },
+      "category": "R1",
+      "trigger": {
+        "fr": "Candidat hors Maroc",
+        "en": "Applicant outside Morocco"
+      },
+      "steps": [
+        {
+          "fr": "Répondre aux demandes à distance",
+          "en": "Answer remote enquiries"
+        },
+        {
+          "fr": "Vérifier équivalences",
+          "en": "Check degree equivalences"
+        },
+        {
+          "fr": "Accompagner visa et logement",
+          "en": "Help with visa and housing"
+        }
+      ],
+      "owner": "Développement / Relations internationales",
+      "systems": [
+        "E-mail",
+        "WhatsApp"
+      ],
+      "badge": "inferred",
+      "source": "s18",
+      "volume": {
+        "text": {
+          "fr": "Étudiants venus de toute l'Afrique ; présence sur SenCampus (Sénégal)",
+          "en": "Students from across Africa; listed on SenCampus (Senegal)"
+        },
+        "badge": "fact",
+        "source": "s18"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 120000,
+          "badge": "assumed",
+          "reason": "3–4 extra international students × ~35k margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P05",
+      "name": {
+        "fr": "Traitement des candidatures",
+        "en": "Application processing"
+      },
+      "category": "R2",
+      "trigger": {
+        "fr": "Dossier déposé sur le portail",
+        "en": "Application filed on the portal"
+      },
+      "steps": [
+        {
+          "fr": "Créer le compte candidat",
+          "en": "Create applicant account"
+        },
+        {
+          "fr": "Vérifier pièces et relevés",
+          "en": "Check documents and transcripts"
+        },
+        {
+          "fr": "Relancer les pièces manquantes",
+          "en": "Chase missing documents"
+        },
+        {
+          "fr": "Transmettre au jury",
+          "en": "Send to selection panel"
+        }
+      ],
+      "owner": "Admissions",
+      "systems": [
+        "Odoo v19 — portail candidature"
+      ],
+      "badge": "fact",
+      "source": "s7",
+      "volume": {
+        "text": {
+          "fr": "3 parcours : bachelier, étudiant (FI), professionnel (FC)",
+          "en": "3 paths: high-school graduate, student, professional"
+        },
+        "badge": "fact",
+        "source": "s7"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 20,
+          "badge": "assumed",
+          "reason": "~1 000 files/yr × 1 h ÷ 46 wk"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 100000,
+          "badge": "assumed",
+          "reason": "3 applicants not lost to slow file handling × ~35k margin"
+        },
+        "painScore": 5
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 45000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "« Traitement de dossier » classé n°4 des solutions discutées ; Admissions cité comme point de douleur ; vérifier d'abord si l'OCR d'Odoo v19 suffit",
+            "en": "'Application processing' ranked #4 of the solutions discussed; Admissions named as a pain point; check first whether Odoo v19 OCR is enough"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ],
+      "upstream": [
+        "P02"
+      ],
+      "downstream": [
+        "P06"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": {
+        "fr": "Sélection : tests, entretiens & décisions",
+        "en": "Selection: tests, interviews & decisions"
+      },
+      "category": "R2",
+      "trigger": {
+        "fr": "Dossier complet",
+        "en": "Complete file"
+      },
+      "steps": [
+        {
+          "fr": "Convoquer au test ou à l'entretien",
+          "en": "Invite to test or interview"
+        },
+        {
+          "fr": "Évaluer et noter",
+          "en": "Assess and score"
+        },
+        {
+          "fr": "Décider et notifier",
+          "en": "Decide and notify"
+        }
+      ],
+      "owner": "Jurys d'admission",
+      "systems": [
+        "Odoo",
+        "Excel"
+      ],
+      "badge": "inferred",
+      "source": "s10",
+      "volume": {
+        "text": {
+          "fr": "Sélection sur dossier + entretien (doctorat : 60/40 sur 100)",
+          "en": "File + interview (doctorate: 60/40 out of 100)"
+        },
+        "badge": "fact",
+        "source": "s10"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 12,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 20000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 5000,
+        "buildWeeks": 3
+      },
+      "upstream": [
+        "P05"
+      ],
+      "downstream": [
+        "P07"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": {
+        "fr": "Inscription & information sur les frais",
+        "en": "Enrolment & fee information"
+      },
+      "category": "R2",
+      "trigger": {
+        "fr": "Candidat admis",
+        "en": "Admitted candidate"
+      },
+      "steps": [
+        {
+          "fr": "Envoyer conditions financières",
+          "en": "Send financial terms"
+        },
+        {
+          "fr": "Encaisser frais d'inscription",
+          "en": "Collect registration fee"
+        },
+        {
+          "fr": "Créer le dossier étudiant",
+          "en": "Create student record"
+        },
+        {
+          "fr": "Ouvrir accès au portail",
+          "en": "Open portal access"
+        }
+      ],
+      "owner": "Admissions / Scolarité",
+      "systems": [
+        "Odoo",
+        "Portail étudiant"
+      ],
+      "badge": "inferred",
+      "source": "s4",
+      "volume": {
+        "text": {
+          "fr": "Frais communiqués au cas par cas par le service Admissions",
+          "en": "Fees given case by case by Admissions"
+        },
+        "badge": "fact",
+        "source": "s4"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 80000,
+          "badge": "assumed",
+          "reason": "2–3 admitted candidates kept from competitors × ~35k margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 50000,
+        "runCostYear": 12000,
+        "buildWeeks": 4
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "« Inscription, c'est ChatGPT » : ChatGPT est déjà utilisé à l'inscription (usage exact à préciser)",
+            "en": "'Enrolment is ChatGPT': ChatGPT is already used for enrolment (exact use to clarify)"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ],
+      "upstream": [
+        "P06"
+      ],
+      "downstream": [
+        "P08"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": {
+        "fr": "Facturation & échéanciers de scolarité",
+        "en": "Tuition invoicing & payment plans"
+      },
+      "category": "R3",
+      "trigger": {
+        "fr": "Inscription confirmée",
+        "en": "Enrolment confirmed"
+      },
+      "steps": [
+        {
+          "fr": "Établir l'échéancier",
+          "en": "Set payment plan"
+        },
+        {
+          "fr": "Émettre les factures",
+          "en": "Issue invoices"
+        },
+        {
+          "fr": "Enregistrer les paiements",
+          "en": "Record payments"
+        }
+      ],
+      "owner": "Direction administrative et financière",
+      "systems": [
+        "Odoo (supposé)",
+        "Excel"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Une ligne de facturation par étudiant et par échéance",
+          "en": "One billing line per student and instalment"
+        },
+        "badge": "inferred",
+        "reason": "~1 200 students × instalments"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 15,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.6,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 60000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 50000,
+        "runCostYear": 12000,
+        "buildWeeks": 4
+      },
+      "upstream": [
+        "P07"
+      ],
+      "downstream": [
+        "P09"
+      ]
+    },
+    {
+      "id": "P09",
+      "name": {
+        "fr": "Recouvrement & relances des impayés",
+        "en": "Collections & arrears follow-up"
+      },
+      "category": "R3",
+      "trigger": {
+        "fr": "Échéance dépassée",
+        "en": "Instalment overdue"
+      },
+      "steps": [
+        {
+          "fr": "Extraire les retards",
+          "en": "Pull overdue list"
+        },
+        {
+          "fr": "Relancer étudiant ou parent",
+          "en": "Remind student or parent"
+        },
+        {
+          "fr": "Bloquer documents si besoin",
+          "en": "Hold documents if needed"
+        },
+        {
+          "fr": "Escalader à la direction",
+          "en": "Escalate to management"
+        }
+      ],
+      "owner": "Direction administrative et financière",
+      "systems": [
+        "Excel",
+        "Téléphone"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Non publié",
+          "en": "Not published"
+        },
+        "badge": "assumed",
+        "reason": "sector norm"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 15,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 250000,
+          "badge": "assumed",
+          "reason": "~40% of an assumed 1% bad-debt rate on tuition"
+        },
+        "painScore": 4
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 10000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P10",
+      "name": {
+        "fr": "Planification des cours & emplois du temps",
+        "en": "Course scheduling & timetables"
+      },
+      "category": "R4",
+      "trigger": {
+        "fr": "Semestre, absence, changement de salle",
+        "en": "Semester, absence, room change"
+      },
+      "steps": [
+        {
+          "fr": "Collecter disponibilités enseignants",
+          "en": "Collect teacher availability"
+        },
+        {
+          "fr": "Affecter salles et créneaux",
+          "en": "Assign rooms and slots"
+        },
+        {
+          "fr": "Publier l'emploi du temps",
+          "en": "Publish timetable"
+        },
+        {
+          "fr": "Gérer les modifications",
+          "en": "Handle changes"
+        }
+      ],
+      "owner": "Chargée de planification",
+      "systems": [
+        "Excel (supposé)",
+        "Portail",
+        "Odoo v19"
+      ],
+      "badge": "fact",
+      "source": "s17",
+      "volume": {
+        "text": {
+          "fr": "2 écoles, temps plein + temps aménagé, 2 campus",
+          "en": "2 schools, full-time + part-time, 2 campuses"
+        },
+        "badge": "fact",
+        "source": "s17"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 25,
+          "badge": "inferred",
+          "source": "s17",
+          "reason": "dedicated planning role recruited (s17)"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 40000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 5
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 5
+      },
+      "effort": {
+        "buildCost": 80000,
+        "runCostYear": 15000,
+        "buildWeeks": 6
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "Poste dédié de Chargée de planification recruté en septembre 2026",
+            "en": "Dedicated scheduling officer hired September 2026"
+          },
+          "badge": "fact",
+          "source": "s17"
+        },
+        {
+          "text": {
+            "fr": "Planification classée n°1 des solutions discutées : optimisation + collecte intelligente des informations ; « Scheduling » cité comme point de douleur",
+            "en": "Scheduling ranked #1 of the solutions discussed: optimisation + smart information gathering; scheduling named as a pain point"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ],
+      "upstream": [
+        "P07"
+      ],
+      "downstream": [
+        "P11"
+      ]
+    },
+    {
+      "id": "P11",
+      "name": {
+        "fr": "Suivi des présences & absences",
+        "en": "Attendance & absence tracking"
+      },
+      "category": "R4",
+      "trigger": {
+        "fr": "Chaque séance",
+        "en": "Every session"
+      },
+      "steps": [
+        {
+          "fr": "Faire l'appel",
+          "en": "Take attendance"
+        },
+        {
+          "fr": "Saisir les absences",
+          "en": "Record absences"
+        },
+        {
+          "fr": "Prévenir étudiant / parent",
+          "en": "Notify student / parent"
+        }
+      ],
+      "owner": "Enseignants / Scolarité",
+      "systems": [
+        "Portail enseignant",
+        "Papier (supposé)"
+      ],
+      "badge": "inferred",
+      "source": "s8",
+      "volume": {
+        "text": {
+          "fr": "Chaque séance de chaque groupe",
+          "en": "Every session of every group"
+        },
+        "badge": "inferred",
+        "reason": "follows from the activity described"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 12,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.7,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 30000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 45000,
+        "runCostYear": 10000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P12",
+      "name": {
+        "fr": "Supports pédagogiques & portail enseignant",
+        "en": "Course material & teacher portal"
+      },
+      "category": "R4",
+      "trigger": {
+        "fr": "Début de module",
+        "en": "Module start"
+      },
+      "steps": [
+        {
+          "fr": "Déposer supports",
+          "en": "Upload material"
+        },
+        {
+          "fr": "Gérer les accès",
+          "en": "Manage access"
+        },
+        {
+          "fr": "Mettre à jour le contenu",
+          "en": "Update content"
+        }
+      ],
+      "owner": "Enseignants",
+      "systems": [
+        "Portail enseignant",
+        "30+ logiciels pro"
+      ],
+      "badge": "fact",
+      "source": "s8",
+      "volume": {
+        "text": {
+          "fr": "30+ logiciels professionnels intégrés aux cours",
+          "en": "30+ professional software tools in courses"
+        },
+        "badge": "fact",
+        "source": "s8"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 10000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P13",
+      "name": {
+        "fr": "Organisation des examens & saisie des notes",
+        "en": "Exam organisation & grade entry"
+      },
+      "category": "R5",
+      "trigger": {
+        "fr": "Session d'examens",
+        "en": "Exam session"
+      },
+      "steps": [
+        {
+          "fr": "Planifier et convoquer",
+          "en": "Schedule and summon"
+        },
+        {
+          "fr": "Organiser la surveillance",
+          "en": "Organise invigilation"
+        },
+        {
+          "fr": "Collecter et saisir les notes",
+          "en": "Collect and enter grades"
+        }
+      ],
+      "owner": "Scolarité / Affaires académiques",
+      "systems": [
+        "Excel (supposé)",
+        "Portail"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "2 sessions par an + rattrapages",
+          "en": "2 sessions a year + resits"
+        },
+        "badge": "assumed",
+        "reason": "sector norm"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 20,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 50000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 4
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 60000,
+        "runCostYear": 12000,
+        "buildWeeks": 4
+      },
+      "upstream": [
+        "P11"
+      ],
+      "downstream": [
+        "P14"
+      ]
+    },
+    {
+      "id": "P14",
+      "name": {
+        "fr": "Délibérations, relevés & diplômes",
+        "en": "Deliberations, transcripts & diplomas"
+      },
+      "category": "R5",
+      "trigger": {
+        "fr": "Fin de semestre / d'année",
+        "en": "End of semester / year"
+      },
+      "steps": [
+        {
+          "fr": "Préparer les PV de jury",
+          "en": "Prepare jury minutes"
+        },
+        {
+          "fr": "Éditer les relevés",
+          "en": "Issue transcripts"
+        },
+        {
+          "fr": "Préparer les diplômes d'État",
+          "en": "Prepare state diplomas"
+        }
+      ],
+      "owner": "Affaires académiques",
+      "systems": [
+        "Excel (supposé)"
+      ],
+      "badge": "inferred",
+      "source": "s1",
+      "volume": {
+        "text": {
+          "fr": "Diplômes d'État : licence, master, ingénieur",
+          "en": "State diplomas: bachelor, master, engineer"
+        },
+        "badge": "fact",
+        "source": "s1"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 12,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 60000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 50000,
+        "runCostYear": 10000,
+        "buildWeeks": 4
+      },
+      "upstream": [
+        "P13"
+      ],
+      "downstream": [
+        "P20"
+      ]
+    },
+    {
+      "id": "P15",
+      "name": {
+        "fr": "Demandes d'attestations & documents",
+        "en": "Certificate & document requests"
+      },
+      "category": "R5",
+      "trigger": {
+        "fr": "Demande d'un étudiant",
+        "en": "Student request"
+      },
+      "steps": [
+        {
+          "fr": "Recevoir la demande",
+          "en": "Receive request"
+        },
+        {
+          "fr": "Vérifier que l'étudiant est financièrement régularisé",
+          "en": "Check the student's fees are settled"
+        },
+        {
+          "fr": "Éditer et signer",
+          "en": "Produce and sign"
+        },
+        {
+          "fr": "Remettre le document",
+          "en": "Hand over document"
+        }
+      ],
+      "owner": "Scolarité",
+      "systems": [
+        "Word",
+        "Portail étudiant",
+        "n8n (en partie)"
+      ],
+      "badge": "inferred",
+      "source": "s8",
+      "volume": {
+        "text": {
+          "fr": "Attestations de scolarité, de réussite, conventions…",
+          "en": "Enrolment and success certificates, agreements…"
+        },
+        "badge": "inferred",
+        "reason": "follows from the activity described"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "~40 requests/week × 15 min"
+        },
+        "automatableShare": {
+          "value": 0.8,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 5,
+        "standardised": 5,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 25000,
+        "runCostYear": 6000,
+        "buildWeeks": 2
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "Attestation de scolarité délivrée seulement si l'étudiant est financièrement régularisé ; demandes de documents déjà en partie sur n8n",
+            "en": "Enrolment certificate only issued once fees are settled; document requests already partly on n8n"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "name": {
+        "fr": "Conventions & suivi des stages",
+        "en": "Internship agreements & tracking"
+      },
+      "category": "R6",
+      "trigger": {
+        "fr": "Stage trouvé par l'étudiant",
+        "en": "Internship found by student"
+      },
+      "steps": [
+        {
+          "fr": "Établir la convention",
+          "en": "Draft the agreement"
+        },
+        {
+          "fr": "Faire signer 3 parties",
+          "en": "Get 3-party signatures"
+        },
+        {
+          "fr": "Suivre le stage",
+          "en": "Track the internship"
+        },
+        {
+          "fr": "Collecter évaluation et rapport",
+          "en": "Collect evaluation and report"
+        }
+      ],
+      "owner": "Career Center",
+      "systems": [
+        "Word",
+        "E-mail"
+      ],
+      "badge": "fact",
+      "source": "s6",
+      "volume": {
+        "text": {
+          "fr": "Stage chaque année : 1re année, 2e-4e année (mai-juillet), PFE (février-juillet)",
+          "en": "An internship every year: 1st yr, 2nd-4th yr (May-July), final project (Feb-July)"
+        },
+        "badge": "fact",
+        "source": "s6"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 15,
+          "badge": "inferred",
+          "reason": "~1 000 agreements/yr × 40 min ÷ 46 wk"
+        },
+        "automatableShare": {
+          "value": 0.7,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 40000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 4
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 5,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      },
+      "upstream": [
+        "P10"
+      ],
+      "downstream": [
+        "P17"
+      ]
+    },
+    {
+      "id": "P17",
+      "name": {
+        "fr": "Relations entreprises & Job Day",
+        "en": "Employer relations & Job Day"
+      },
+      "category": "R6",
+      "trigger": {
+        "fr": "Offre d'une entreprise, Job Day",
+        "en": "Company offer, Job Day"
+      },
+      "steps": [
+        {
+          "fr": "Recevoir les offres",
+          "en": "Receive offers"
+        },
+        {
+          "fr": "Diffuser aux étudiants",
+          "en": "Share with students"
+        },
+        {
+          "fr": "Organiser le Job Day",
+          "en": "Run Job Day"
+        },
+        {
+          "fr": "Mettre en relation étudiants et recruteurs",
+          "en": "Match students with recruiters"
+        }
+      ],
+      "owner": "Career Center",
+      "systems": [
+        "Formulaire « Proposer une opportunité »",
+        "E-mail"
+      ],
+      "badge": "fact",
+      "source": "s5",
+      "volume": {
+        "text": {
+          "fr": "90+ partenariats ; 90 % d'insertion en moins de 3 mois",
+          "en": "90+ partnerships; 90% placed within 3 months"
+        },
+        "badge": "fact",
+        "source": "s5"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 60000,
+          "badge": "assumed",
+          "reason": "placement results as a recruitment argument ≈ 2 enrolments × ~35k margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 35000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P18",
+      "name": {
+        "fr": "Vente de la formation continue & Executive",
+        "en": "Selling continuing & executive education"
+      },
+      "category": "R7",
+      "trigger": {
+        "fr": "Demande d'un professionnel ou d'une entreprise",
+        "en": "Request from a professional or company"
+      },
+      "steps": [
+        {
+          "fr": "Qualifier le besoin",
+          "en": "Qualify the need"
+        },
+        {
+          "fr": "Proposer un parcours",
+          "en": "Propose a programme"
+        },
+        {
+          "fr": "Chiffrer et contractualiser",
+          "en": "Price and contract"
+        },
+        {
+          "fr": "Planifier les sessions",
+          "en": "Schedule sessions"
+        }
+      ],
+      "owner": "Développement",
+      "systems": [
+        "Formulaires site"
+      ],
+      "badge": "fact",
+      "source": "s11",
+      "volume": {
+        "text": {
+          "fr": "Catalogue entreprises « bientôt disponible » ; 2 Executive Masters ingénierie + 2 business",
+          "en": "Company catalogue 'coming soon'; 2 engineering + 2 business executive masters"
+        },
+        "badge": "fact",
+        "source": "s11"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 135000,
+          "badge": "assumed",
+          "reason": "6 company programmes/yr × ~45k MAD × 50% margin; catalogue not live (s11)"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 5
+      },
+      "effort": {
+        "buildCost": 45000,
+        "runCostYear": 10000,
+        "buildWeeks": 4
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "La page « Former vos collaborateurs » annonce un catalogue qui n'est pas encore en ligne",
+            "en": "The 'Train your teams' page announces a catalogue that is not online yet"
+          },
+          "badge": "fact",
+          "source": "s11"
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "name": {
+        "fr": "Accompagnement des étudiants & prévention du décrochage",
+        "en": "Student support & drop-out prevention"
+      },
+      "category": "R8",
+      "trigger": {
+        "fr": "Difficulté signalée ou absences répétées",
+        "en": "Reported difficulty or repeated absences"
+      },
+      "steps": [
+        {
+          "fr": "Repérer l'étudiant",
+          "en": "Spot the student"
+        },
+        {
+          "fr": "Écouter et orienter",
+          "en": "Listen and refer"
+        },
+        {
+          "fr": "Suivre la situation",
+          "en": "Follow up"
+        }
+      ],
+      "owner": "Cellule d'écoute / Scolarité",
+      "systems": [
+        "Rendez-vous"
+      ],
+      "badge": "fact",
+      "source": "s21",
+      "volume": {
+        "text": {
+          "fr": "Cellule d'écoute confidentielle",
+          "en": "Confidential listening service"
+        },
+        "badge": "fact",
+        "source": "s21"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 6,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.2,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 140000,
+          "badge": "assumed",
+          "reason": "4 students kept × ~50k fee × 70% margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 2,
+        "aiFit": 2,
+        "integration": 4,
+        "compliance": 2
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P20",
+      "name": {
+        "fr": "Relations alumni & suivi de l'insertion",
+        "en": "Alumni relations & placement tracking"
+      },
+      "category": "R8",
+      "trigger": {
+        "fr": "Diplomation",
+        "en": "Graduation"
+      },
+      "steps": [
+        {
+          "fr": "Inscrire sur la plateforme alumni",
+          "en": "Enrol on alumni platform"
+        },
+        {
+          "fr": "Animer le réseau",
+          "en": "Run the network"
+        },
+        {
+          "fr": "Suivre l'insertion",
+          "en": "Track careers"
+        }
+      ],
+      "owner": "Career Center / Communication",
+      "systems": [
+        "alumni.hestim.ma"
+      ],
+      "badge": "fact",
+      "source": "s22",
+      "volume": {
+        "text": {
+          "fr": "4 600+ lauréats",
+          "en": "4,600+ graduates"
+        },
+        "badge": "fact",
+        "source": "s22"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 4,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 35000,
+          "badge": "assumed",
+          "reason": "~1 enrolment/yr via alumni referral × ~35k margin"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 25000,
+        "runCostYear": 6000,
+        "buildWeeks": 2
+      }
+    },
+    {
+      "id": "P21",
+      "name": {
+        "fr": "Recrutement & gestion des vacataires et permanents",
+        "en": "Faculty recruitment & adjunct management"
+      },
+      "category": "C1",
+      "trigger": {
+        "fr": "Nouveau module ou départ",
+        "en": "New module or departure"
+      },
+      "steps": [
+        {
+          "fr": "Recruter (avis du Conseil scientifique)",
+          "en": "Recruit (Scientific Council opinion)"
+        },
+        {
+          "fr": "Contractualiser",
+          "en": "Contract"
+        },
+        {
+          "fr": "Suivre les heures",
+          "en": "Track hours"
+        },
+        {
+          "fr": "Payer les vacations",
+          "en": "Pay adjunct hours"
+        }
+      ],
+      "owner": "Affaires académiques / DAF",
+      "systems": [
+        "Excel (supposé)"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Professeurs permanents et vacataires",
+          "en": "Permanent and adjunct faculty"
+        },
+        "badge": "inferred",
+        "reason": "job ad for a permanent professor (s16) + part-time programmes"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 20,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 50000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 4
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 60000,
+        "runCostYear": 12000,
+        "buildWeeks": 4
+      }
+    },
+    {
+      "id": "P22",
+      "name": {
+        "fr": "Paie & administration RH",
+        "en": "Payroll & HR admin"
+      },
+      "category": "C1",
+      "trigger": {
+        "fr": "Fin de mois",
+        "en": "Month end"
+      },
+      "steps": [
+        {
+          "fr": "Collecter les variables",
+          "en": "Collect pay variables"
+        },
+        {
+          "fr": "Calculer la paie (CNSS, AMO, IR)",
+          "en": "Run payroll (CNSS, AMO, IR)"
+        },
+        {
+          "fr": "Déclarer",
+          "en": "File declarations"
+        }
+      ],
+      "owner": "DAF",
+      "systems": [
+        "ZKBio (pointage)",
+        "Odoo v19",
+        "n8n"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Mensuel",
+          "en": "Monthly"
+        },
+        "badge": "inferred",
+        "reason": "follows from the activity described"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 15000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 5,
+        "aiFit": 2,
+        "integration": 3,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 25000,
+        "runCostYear": 12000,
+        "buildWeeks": 2
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "Déjà automatisé : pointage ZKBio → Odoo → n8n, rapport envoyé par e-mail pour les salaires et les congés",
+            "en": "Already automated: ZKBio clock-in → Odoo → n8n, report emailed for payroll and leave"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "name": {
+        "fr": "Comptabilité, fournisseurs & reporting financier",
+        "en": "Accounting, suppliers & financial reporting"
+      },
+      "category": "C2",
+      "trigger": {
+        "fr": "Facture fournisseur, fin de mois",
+        "en": "Supplier invoice, month end"
+      },
+      "steps": [
+        {
+          "fr": "Saisir et rapprocher",
+          "en": "Enter and reconcile"
+        },
+        {
+          "fr": "Payer les fournisseurs",
+          "en": "Pay suppliers"
+        },
+        {
+          "fr": "Produire le reporting",
+          "en": "Produce reporting"
+        }
+      ],
+      "owner": "DAF",
+      "systems": [
+        "Odoo (supposé)",
+        "Excel"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Mensuel",
+          "en": "Monthly"
+        },
+        "badge": "inferred",
+        "reason": "follows from the activity described"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 15,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 20000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 45000,
+        "runCostYear": 10000,
+        "buildWeeks": 4
+      }
+    },
+    {
+      "id": "P24",
+      "name": {
+        "fr": "Maintenance des campus, salles & laboratoires",
+        "en": "Campus, room & lab upkeep"
+      },
+      "category": "C3",
+      "trigger": {
+        "fr": "Panne, entretien, rentrée",
+        "en": "Breakdown, servicing, intake"
+      },
+      "steps": [
+        {
+          "fr": "Préparer salles et labos",
+          "en": "Prepare rooms and labs"
+        },
+        {
+          "fr": "Maintenir les équipements",
+          "en": "Maintain equipment"
+        },
+        {
+          "fr": "Gérer les prestataires",
+          "en": "Manage contractors"
+        }
+      ],
+      "owner": "Services généraux",
+      "systems": [
+        "Excel (supposé)"
+      ],
+      "badge": "fact",
+      "source": "s2",
+      "volume": {
+        "text": {
+          "fr": "2 campus, 5 100 m², 900 m² de labos, Smart Factory",
+          "en": "2 campuses, 5,100 m², 900 m² of labs, Smart Factory"
+        },
+        "badge": "fact",
+        "source": "s2"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.2,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 2,
+        "integration": 3,
+        "compliance": 5
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P25",
+      "name": {
+        "fr": "Informatique, comptes & licences logicielles",
+        "en": "IT, accounts & software licences"
+      },
+      "category": "C4",
+      "trigger": {
+        "fr": "Rentrée, nouvel arrivant, panne",
+        "en": "Intake, new joiner, incident"
+      },
+      "steps": [
+        {
+          "fr": "Créer comptes étudiants et enseignants",
+          "en": "Create student and teacher accounts"
+        },
+        {
+          "fr": "Gérer 30+ licences",
+          "en": "Manage 30+ licences"
+        },
+        {
+          "fr": "Support utilisateurs",
+          "en": "User support"
+        }
+      ],
+      "owner": "Informatique",
+      "systems": [
+        "Odoo",
+        "Portails",
+        "30+ logiciels"
+      ],
+      "badge": "inferred",
+      "source": "s1",
+      "volume": {
+        "text": {
+          "fr": "Site, portail de candidature et portails sur Odoo",
+          "en": "Website, application portal and portals on Odoo"
+        },
+        "badge": "fact",
+        "source": "s1"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 30000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 10000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P26",
+      "name": {
+        "fr": "Accréditations & reporting au Ministère",
+        "en": "Accreditation & ministry reporting"
+      },
+      "category": "O1",
+      "trigger": {
+        "fr": "Renouvellement, nouvelle filière, demande du Ministère",
+        "en": "Renewal, new programme, ministry request"
+      },
+      "steps": [
+        {
+          "fr": "Constituer les dossiers d'accréditation",
+          "en": "Build accreditation files"
+        },
+        {
+          "fr": "Collecter les données (effectifs, enseignants)",
+          "en": "Collect data (enrolment, faculty)"
+        },
+        {
+          "fr": "Répondre aux demandes",
+          "en": "Answer requests"
+        }
+      ],
+      "owner": "Direction générale / Qualité",
+      "systems": [
+        "Word",
+        "Excel"
+      ],
+      "badge": "fact",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Reconnaissance par l'État ; doctorat accrédité en octobre 2026 ; conseils selon le décret 2-09-717",
+          "en": "State recognition; doctorate accredited Oct 2026; councils under Decree 2-09-717"
+        },
+        "badge": "fact",
+        "source": "s3"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "peaks around renewals"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 150000,
+          "badge": "assumed",
+          "reason": "renewal delay or refusal risk"
+        },
+        "painScore": 4
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 60000,
+        "runCostYear": 10000,
+        "buildWeeks": 5
+      }
+    },
+    {
+      "id": "P27",
+      "name": {
+        "fr": "Protection des données personnelles (CNDP)",
+        "en": "Personal data protection (CNDP)"
+      },
+      "category": "O1",
+      "trigger": {
+        "fr": "Nouveau traitement de données",
+        "en": "New data processing"
+      },
+      "steps": [
+        {
+          "fr": "Déclarer les traitements à la CNDP",
+          "en": "File processing with CNDP"
+        },
+        {
+          "fr": "Tenir la politique à jour",
+          "en": "Keep the policy up to date"
+        },
+        {
+          "fr": "Gérer les demandes d'accès",
+          "en": "Handle access requests"
+        }
+      ],
+      "owner": "Direction générale",
+      "systems": [
+        "Site web"
+      ],
+      "badge": "fact",
+      "source": "s9",
+      "volume": {
+        "text": {
+          "fr": "Politique citant la loi 09-08 ; numéro d'autorisation CNDP laissé vide",
+          "en": "Policy cites law 09-08; CNDP authorisation number left blank"
+        },
+        "badge": "fact",
+        "source": "s9"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 2,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 80000,
+          "badge": "assumed",
+          "reason": "fine and reputation exposure"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 5,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 5000,
+        "buildWeeks": 3
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "« Autorisé par la CNDP sous la référence n° ………… » : référence non renseignée",
+            "en": "'Authorised by the CNDP under reference …………': reference not filled in"
+          },
+          "badge": "fact",
+          "source": "s9"
+        }
+      ]
+    },
+    {
+      "id": "P28",
+      "name": {
+        "fr": "Démarche qualité, RSE & indicateurs",
+        "en": "Quality, CSR & KPI management"
+      },
+      "category": "O2",
+      "trigger": {
+        "fr": "Revue de direction, audit",
+        "en": "Management review, audit"
+      },
+      "steps": [
+        {
+          "fr": "Suivre les indicateurs",
+          "en": "Track indicators"
+        },
+        {
+          "fr": "Piloter les actions d'amélioration",
+          "en": "Run improvement actions"
+        },
+        {
+          "fr": "Préparer les revues",
+          "en": "Prepare reviews"
+        }
+      ],
+      "owner": "Responsable Qualité & RSE",
+      "systems": [
+        "Excel (supposé)"
+      ],
+      "badge": "fact",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Le Comité de direction suit les indicateurs de performance",
+          "en": "The Management Committee monitors performance indicators"
+        },
+        "badge": "fact",
+        "source": "s3"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 30000,
+          "badge": "assumed",
+          "reason": "expected loss estimate"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 45000,
+        "runCostYear": 10000,
+        "buildWeeks": 4
+      }
+    },
+    {
+      "id": "P29",
+      "name": {
+        "fr": "Conseils, commissions & comités",
+        "en": "Councils, commissions & committees"
+      },
+      "category": "O2",
+      "trigger": {
+        "fr": "Calendrier des instances",
+        "en": "Governance calendar"
+      },
+      "steps": [
+        {
+          "fr": "Convoquer les membres",
+          "en": "Invite members"
+        },
+        {
+          "fr": "Préparer les dossiers",
+          "en": "Prepare papers"
+        },
+        {
+          "fr": "Rédiger les procès-verbaux",
+          "en": "Write minutes"
+        }
+      ],
+      "owner": "Direction générale",
+      "systems": [
+        "Word"
+      ],
+      "badge": "fact",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Conseil d'établissement, Conseil scientifique, 3 commissions, Comité de direction",
+          "en": "Institution Council, Scientific Council, 3 commissions, Management Committee"
+        },
+        "badge": "fact",
+        "source": "s3"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 4,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 5,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 15000,
+        "runCostYear": 4000,
+        "buildWeeks": 2
+      }
+    },
+    {
+      "id": "P30",
+      "name": {
+        "fr": "Recherche & formation doctorale (CEDoc, CERIM)",
+        "en": "Research & doctoral programme (CEDoc, CERIM)"
+      },
+      "category": "O3",
+      "trigger": {
+        "fr": "Campagne doctorale, projet de recherche",
+        "en": "Doctoral campaign, research project"
+      },
+      "steps": [
+        {
+          "fr": "Publier les sujets de thèse",
+          "en": "Publish thesis topics"
+        },
+        {
+          "fr": "Sélectionner (dossier 60 %, entretien 40 %)",
+          "en": "Select (file 60%, interview 40%)"
+        },
+        {
+          "fr": "Suivre les doctorants",
+          "en": "Follow up doctoral students"
+        }
+      ],
+      "owner": "CERIM / CEDoc",
+      "systems": [
+        "Formulaire en ligne"
+      ],
+      "badge": "fact",
+      "source": "s10",
+      "volume": {
+        "text": {
+          "fr": "Candidatures du 23 septembre au 15 octobre 2026",
+          "en": "Applications 23 September – 15 October 2026"
+        },
+        "badge": "fact",
+        "source": "s10"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 6,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.3,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 2
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 4,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 30000,
+        "runCostYear": 6000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P31",
+      "name": {
+        "fr": "Partenariats académiques & mobilité d'échange",
+        "en": "Academic partnerships & exchange mobility"
+      },
+      "category": "O3",
+      "trigger": {
+        "fr": "Nouvel accord, semestre d'échange",
+        "en": "New agreement, exchange semester"
+      },
+      "steps": [
+        {
+          "fr": "Négocier les accords",
+          "en": "Negotiate agreements"
+        },
+        {
+          "fr": "Sélectionner les étudiants mobiles",
+          "en": "Select mobile students"
+        },
+        {
+          "fr": "Gérer les doubles diplômes",
+          "en": "Run dual degrees"
+        }
+      ],
+      "owner": "Chargé(e) des relations internationales",
+      "systems": [
+        "E-mail"
+      ],
+      "badge": "fact",
+      "source": "s12",
+      "volume": {
+        "text": {
+          "fr": "Double diplôme avec ESTIA depuis 2010 ; ULCO, UPHF, INSA Hauts-de-France ; membre AACSB",
+          "en": "Dual degree with ESTIA since 2010; ULCO, UPHF, INSA Hauts-de-France; AACSB member"
+        },
+        "badge": "fact",
+        "source": "s12"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "inferred",
+          "source": "s17",
+          "reason": "dedicated role recruited (s17)"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 60000,
+          "badge": "assumed",
+          "reason": "dual-degree appeal ≈ 2 enrolments × ~35k margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 4,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 35000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P32",
+      "name": {
+        "fr": "Réinscriptions annuelles",
+        "en": "Annual re-enrolment"
+      },
+      "category": "R8",
+      "trigger": {
+        "fr": "Fin d'année universitaire",
+        "en": "End of academic year"
+      },
+      "steps": [
+        {
+          "fr": "Vérifier résultats et situation financière",
+          "en": "Check results and balance"
+        },
+        {
+          "fr": "Envoyer le dossier de réinscription",
+          "en": "Send re-enrolment pack"
+        },
+        {
+          "fr": "Relancer les non-réinscrits",
+          "en": "Chase students who haven't re-enrolled"
+        },
+        {
+          "fr": "Confirmer l'inscription",
+          "en": "Confirm enrolment"
+        }
+      ],
+      "owner": "Scolarité / DAF",
+      "systems": [
+        "Odoo (supposé)",
+        "Portail étudiant"
+      ],
+      "badge": "inferred",
+      "reason": "multi-year programmes require annual re-registration",
+      "volume": {
+        "text": {
+          "fr": "Chaque étudiant des années 2 à 5, chaque été",
+          "en": "Every 2nd–5th-year student, every summer"
+        },
+        "badge": "inferred",
+        "reason": "multi-year programmes require annual re-registration"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 10,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 160000,
+          "badge": "assumed",
+          "reason": "+0.5 pt re-enrolment on ~900 continuing students ≈ 4–5 students × ~35k margin"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 4,
+        "standardised": 4,
+        "aiFit": 4,
+        "integration": 3,
+        "compliance": 4
+      },
+      "effort": {
+        "buildCost": 40000,
+        "runCostYear": 8000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P33",
+      "name": {
+        "fr": "Bourses, réductions & remises",
+        "en": "Scholarships, discounts & fee waivers"
+      },
+      "category": "R3",
+      "trigger": {
+        "fr": "Demande d'un candidat ou d'une famille",
+        "en": "Request from a candidate or family"
+      },
+      "steps": [
+        {
+          "fr": "Recevoir la demande",
+          "en": "Receive the request"
+        },
+        {
+          "fr": "Appliquer la grille (mérite, fratrie, paiement anticipé)",
+          "en": "Apply the rules (merit, siblings, early payment)"
+        },
+        {
+          "fr": "Faire valider",
+          "en": "Get approval"
+        },
+        {
+          "fr": "Répercuter sur l'échéancier",
+          "en": "Apply to the payment plan"
+        }
+      ],
+      "owner": "Admissions / DAF",
+      "systems": [
+        "Excel (supposé)"
+      ],
+      "badge": "inferred",
+      "source": "s4",
+      "volume": {
+        "text": {
+          "fr": "Frais négociés au cas par cas par téléphone",
+          "en": "Fees discussed case by case by phone"
+        },
+        "badge": "fact",
+        "source": "s4"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 6,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.4,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "riskCostYear": {
+          "value": 100000,
+          "badge": "assumed",
+          "reason": "discounts granted without one written rule: leakage on an assumed ~60M MAD tuition base"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 3,
+        "aiFit": 3,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 35000,
+        "runCostYear": 6000,
+        "buildWeeks": 3
+      }
+    },
+    {
+      "id": "P34",
+      "name": {
+        "fr": "Conception & lancement de programmes",
+        "en": "Programme design & launch"
+      },
+      "category": "R9",
+      "trigger": {
+        "fr": "Besoin du marché, demande d'entreprise",
+        "en": "Market need, company request"
+      },
+      "steps": [
+        {
+          "fr": "Étudier la demande",
+          "en": "Study demand"
+        },
+        {
+          "fr": "Construire la maquette",
+          "en": "Build the curriculum"
+        },
+        {
+          "fr": "Avis du Conseil scientifique",
+          "en": "Scientific Council opinion"
+        },
+        {
+          "fr": "Déposer le dossier au Ministère",
+          "en": "File with the Ministry"
+        },
+        {
+          "fr": "Lancer la promotion",
+          "en": "Launch the first intake"
+        }
+      ],
+      "owner": "Affaires académiques / Direction générale",
+      "systems": [
+        "Word",
+        "Excel"
+      ],
+      "badge": "inferred",
+      "source": "s3",
+      "volume": {
+        "text": {
+          "fr": "Nouvelles options (cybersécurité, IA & big data), Executive Masters",
+          "en": "New tracks (cybersecurity, AI & big data), executive masters"
+        },
+        "badge": "fact",
+        "source": "s3"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 8,
+          "badge": "assumed",
+          "reason": "sector norm for a ~1 200-student school"
+        },
+        "automatableShare": {
+          "value": 0.2,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "revenueUpliftYear": {
+          "value": 175000,
+          "badge": "assumed",
+          "reason": "one programme launched a semester earlier ≈ 10 students × ~35k margin × 0.5 yr"
+        },
+        "painScore": 3
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 2,
+        "aiFit": 2,
+        "integration": 4,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 50000,
+        "runCostYear": 8000,
+        "buildWeeks": 5
+      }
+    },
+    {
+      "id": "P35",
+      "name": {
+        "fr": "Réponses aux questions des étudiants",
+        "en": "Answering student questions"
+      },
+      "category": "R8",
+      "trigger": {
+        "fr": "Question d'un étudiant (scolarité, emploi du temps, procédures)",
+        "en": "Student question (registrar, timetable, procedures)"
+      },
+      "steps": [
+        {
+          "fr": "Recevoir la question (guichet, téléphone, WhatsApp)",
+          "en": "Receive the question (desk, phone, WhatsApp)"
+        },
+        {
+          "fr": "Chercher la réponse dans les règles et calendriers",
+          "en": "Look up rules and calendars"
+        },
+        {
+          "fr": "Répondre ou orienter vers le bon service",
+          "en": "Answer or route to the right office"
+        }
+      ],
+      "owner": "Scolarité",
+      "systems": [
+        "Application étudiante",
+        "Odoo v19"
+      ],
+      "badge": "client",
+      "source": "client-call",
+      "volume": {
+        "text": {
+          "fr": "Non mesuré : ~1 200 étudiants",
+          "en": "Not measured: ~1,200 students"
+        },
+        "badge": "assumed",
+        "reason": "student count assumed (research.md §Volumes)"
+      },
+      "metrics": {
+        "hoursPerWeek": {
+          "value": 20,
+          "badge": "assumed",
+          "reason": "~1 200 students × ~1 question every 2 months × ~10 min ≈ 20 h/week"
+        },
+        "automatableShare": {
+          "value": 0.5,
+          "badge": "assumed",
+          "reason": "share of rule-based steps"
+        },
+        "painScore": 5
+      },
+      "gates": {
+        "data": 3,
+        "standardised": 4,
+        "aiFit": 5,
+        "integration": 3,
+        "compliance": 3
+      },
+      "effort": {
+        "buildCost": 70000,
+        "runCostYear": 15000,
+        "buildWeeks": 5
+      },
+      "pain": [
+        {
+          "text": {
+            "fr": "« Chatbot interne pour étudiants » classé n°2 des solutions discutées, avec une base documentaire (RAG) dans l'application",
+            "en": "'Internal student chatbot' ranked #2 of the solutions discussed, using a document base (RAG) in the app"
+          },
+          "badge": "client",
+          "source": "client-call"
+        }
+      ]
+    }
+  ],
+  "proposals": {
+    "P18": {
+      "type": "process_fix",
+      "title": {
+        "fr": "Catalogue Executive en ligne & pipeline B2B",
+        "en": "Online executive catalogue & B2B pipeline"
+      },
+      "summary": {
+        "fr": "Publier le catalogue entreprises annoncé, avec une demande de devis qui crée une opportunité dans le CRM Odoo et un suivi jusqu'à la signature.",
+        "en": "Publish the announced company catalogue, with a quote request that creates an opportunity in Odoo CRM and is followed through to signature."
+      },
+      "before": [
+        {
+          "fr": "Page « catalogue bientôt disponible »",
+          "en": "'Catalogue coming soon' page"
+        },
+        {
+          "fr": "Demandes entreprises reçues par formulaire générique",
+          "en": "Company requests arrive via a generic form"
+        },
+        {
+          "fr": "Pas de suivi commercial visible",
+          "en": "No visible sales follow-up"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Catalogue en ligne : 4 Executive Masters + formations courtes",
+          "en": "Online catalogue: 4 executive masters + short courses"
+        },
+        {
+          "fr": "Demande de devis → opportunité CRM",
+          "en": "Quote request → CRM opportunity"
+        },
+        {
+          "fr": "Relances et propositions types",
+          "en": "Follow-ups and proposal templates"
+        }
+      ],
+      "tools": [
+        "Odoo Website",
+        "Odoo CRM",
+        "Odoo eLearning (option)"
+      ],
+      "data": [
+        {
+          "fr": "Programmes Executive existants",
+          "en": "Existing executive programmes"
+        },
+        {
+          "fr": "Grille tarifaire entreprises",
+          "en": "Company price list"
+        }
+      ],
+      "timelineWeeks": 4,
+      "priceMAD": 45000,
+      "runCostYearMAD": 10000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Demandes entreprises / mois",
+            "en": "Company requests / month"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "×2 en 6 mois",
+            "en": "×2 in 6 months"
+          }
+        },
+        {
+          "name": {
+            "fr": "Délai de proposition",
+            "en": "Proposal turnaround"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "< 5 jours",
+            "en": "< 5 days"
+          }
+        }
+      ],
+      "evalPlan": {
+        "fr": "Mise en ligne sur 2 programmes pilotes ; on compte les demandes qualifiées pendant 8 semaines.",
+        "en": "Go live with 2 pilot programmes; count qualified requests for 8 weeks."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Le Directeur du Développement valide chaque proposition",
+          "en": "Development director approves every proposal"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Catalogue incomplet ou prix non arbitrés",
+          "en": "Incomplete catalogue or prices not set"
+        },
+        {
+          "fr": "Pas de commercial dédié pour relancer",
+          "en": "No dedicated salesperson to follow up"
+        }
+      ],
+      "adoption": {
+        "fr": "Commencer par les 2 Executive Masters ingénierie, puis le business.",
+        "en": "Start with the 2 engineering executive masters, then business."
+      },
+      "buildVsBuy": {
+        "fr": "Odoo est déjà en place : on active Website + CRM plutôt qu'un nouvel outil.",
+        "en": "Odoo is already in place: enable Website + CRM rather than add a new tool."
+      }
+    },
+    "P09": {
+      "type": "automation",
+      "title": {
+        "fr": "Relances automatiques des impayés de scolarité",
+        "en": "Automated tuition arrears reminders"
+      },
+      "summary": {
+        "fr": "Chaque échéance dépassée déclenche une séquence de rappels (WhatsApp, e-mail, SMS) à l'étudiant ou au parent, avec escalade à la DAF au-delà d'un seuil.",
+        "en": "Every overdue instalment triggers a reminder sequence (WhatsApp, email, SMS) to the student or parent, escalating to finance above a threshold."
+      },
+      "before": [
+        {
+          "fr": "Extraction manuelle des retards",
+          "en": "Manual overdue list"
+        },
+        {
+          "fr": "Relances téléphoniques irrégulières",
+          "en": "Irregular phone reminders"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Séquence J+3, J+10, J+20",
+          "en": "Sequence D+3, D+10, D+20"
+        },
+        {
+          "fr": "Lien de paiement et plan d'étalement",
+          "en": "Payment link and instalment plan"
+        },
+        {
+          "fr": "Tableau de bord des encours",
+          "en": "Outstanding balance dashboard"
+        }
+      ],
+      "tools": [
+        "Odoo Facturation (relances)",
+        "WhatsApp Business API",
+        "n8n"
+      ],
+      "data": [
+        {
+          "fr": "Échéanciers et paiements par étudiant",
+          "en": "Payment plans and payments per student"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 40000,
+      "runCostYearMAD": 10000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Montant en retard > 30 jours",
+            "en": "Amount overdue > 30 days"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-40 %"
+        },
+        {
+          "name": {
+            "fr": "Heures de relance / semaine",
+            "en": "Reminder hours / week"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-60 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "2 semaines en parallèle des relances manuelles sur une promotion : zéro message envoyé à un étudiant à jour.",
+        "en": "2 weeks in parallel with manual reminders on one cohort: zero messages to students who have paid."
+      },
+      "humanInLoop": [
+        {
+          "fr": "La DAF valide la liste avant chaque envoi les 4 premières semaines",
+          "en": "Finance approves the list before each send for the first 4 weeks"
+        },
+        {
+          "fr": "Exclusion manuelle des cas sociaux",
+          "en": "Manual exclusion of hardship cases"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Paiements enregistrés en retard → rappel à tort",
+          "en": "Payments recorded late → wrong reminder"
+        },
+        {
+          "fr": "Relation avec les familles",
+          "en": "Relationship with families"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer sur la formation continue (adultes payeurs), puis la formation initiale.",
+        "en": "Start with continuing education (adult payers), then full-time students."
+      },
+      "buildVsBuy": {
+        "fr": "Le module de relance d'Odoo suffit si la facturation y est déjà ; sinon n8n sur un export.",
+        "en": "Odoo's follow-up module is enough if billing already lives there; otherwise n8n on an export."
+      },
+      "timing": {
+        "fr": "Avant les échéances de janvier",
+        "en": "Before the January instalments"
+      }
+    },
+    "P02": {
+      "type": "ai_agent",
+      "title": {
+        "fr": "Assistant d'orientation 24/7 & rappel prioritaire",
+        "en": "24/7 guidance assistant & priority callback"
+      },
+      "summary": {
+        "fr": "Un assistant WhatsApp et site répond aux questions courantes (programmes, conditions, calendrier), qualifie le candidat et réserve un rappel avec le bon conseiller. Les frais restent donnés par un humain.",
+        "en": "A WhatsApp and website assistant answers common questions (programmes, entry requirements, dates), qualifies the candidate and books a callback with the right advisor. Fees are still given by a person."
+      },
+      "before": [
+        {
+          "fr": "Chaque demande attend un rappel",
+          "en": "Every request waits for a callback"
+        },
+        {
+          "fr": "Questions répétitives traitées une à une",
+          "en": "Repetitive questions handled one by one"
+        },
+        {
+          "fr": "Suivi des leads dans plusieurs outils",
+          "en": "Leads tracked in several places"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Réponse immédiate 24/7 en FR / AR / EN",
+          "en": "Instant 24/7 answer in FR / AR / EN"
+        },
+        {
+          "fr": "Lead qualifié créé dans Odoo CRM",
+          "en": "Qualified lead created in Odoo CRM"
+        },
+        {
+          "fr": "Rappel réservé dans l'agenda du conseiller",
+          "en": "Callback booked in the advisor's calendar"
+        }
+      ],
+      "tools": [
+        "Claude API",
+        "WhatsApp Business API",
+        "Odoo CRM",
+        "n8n"
+      ],
+      "data": [
+        {
+          "fr": "Fiches programmes, FAQ, calendrier des admissions",
+          "en": "Programme sheets, FAQ, admissions calendar"
+        }
+      ],
+      "timelineWeeks": 5,
+      "priceMAD": 90000,
+      "runCostYearMAD": 25000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Délai de première réponse",
+            "en": "First response time"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "< 2 min"
+        },
+        {
+          "name": {
+            "fr": "Taux demande → candidature",
+            "en": "Lead → application rate"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "+5 pts"
+        }
+      ],
+      "evalPlan": {
+        "fr": "300 vraies questions passées rejouées : 95 % de réponses exactes et aucune information de frais inventée.",
+        "en": "Replay 300 real past questions: 95% correct answers and no invented fee information."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Frais et cas particuliers toujours renvoyés à un conseiller",
+          "en": "Fees and special cases always handed to an advisor"
+        },
+        {
+          "fr": "Relecture hebdomadaire de 20 conversations",
+          "en": "Weekly review of 20 conversations"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Transfert hors du Maroc (API Claude, WhatsApp) de données de candidats, parfois mineurs : autorisation CNDP requise avant mise en service",
+          "en": "Applicant data, sometimes from minors, leaves Morocco (Claude API, WhatsApp): CNDP authorisation required before go-live"
+        },
+        {
+          "fr": "Information obsolète sur les programmes",
+          "en": "Outdated programme information"
+        }
+      ],
+      "adoption": {
+        "fr": "Pilote sur la Business School pendant la campagne de printemps.",
+        "en": "Pilot on the Business School during the spring campaign."
+      },
+      "buildVsBuy": {
+        "fr": "Des chatbots génériques existent, mais l'intérêt est la connexion à Odoo CRM et aux agendas des conseillers.",
+        "en": "Generic chatbots exist; the value is the link to Odoo CRM and advisors' calendars."
+      },
+      "requires": [
+        "P27"
+      ],
+      "timing": {
+        "fr": "Avant la campagne d'admission de printemps",
+        "en": "Before the spring admissions campaign"
+      }
+    },
+    "P19": {
+      "type": "process_fix",
+      "title": {
+        "fr": "Alerte précoce décrochage (absences + notes)",
+        "en": "Early drop-out alert (absences + grades)"
+      },
+      "summary": {
+        "fr": "Une liste hebdomadaire des étudiants à risque (absences répétées, notes en baisse, impayés) est envoyée au responsable de filière, qui oriente vers la cellule d'écoute. Aucune IA sur les données de santé.",
+        "en": "A weekly list of at-risk students (repeated absences, falling grades, arrears) goes to the programme lead, who refers to the listening service. No AI on health data."
+      },
+      "before": [
+        {
+          "fr": "Repérage au cas par cas",
+          "en": "Case-by-case spotting"
+        },
+        {
+          "fr": "Information dispersée entre scolarité, DAF, enseignants",
+          "en": "Information scattered between registrar, finance, teachers"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Liste à risque hebdomadaire",
+          "en": "Weekly at-risk list"
+        },
+        {
+          "fr": "Entretien sous 7 jours",
+          "en": "Meeting within 7 days"
+        },
+        {
+          "fr": "Suivi dans une fiche partagée",
+          "en": "Follow-up in a shared record"
+        }
+      ],
+      "tools": [
+        "Odoo (données présences / notes)",
+        "Google Sheets ou Odoo"
+      ],
+      "data": [
+        {
+          "fr": "Absences, notes, retards de paiement",
+          "en": "Absences, grades, payment delays"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 40000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Taux d'abandon en cours d'année",
+            "en": "In-year drop-out rate"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-30 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Appliquer les règles à l'année précédente : combien d'abandons réels auraient été signalés ?",
+        "en": "Apply the rules to last year: how many actual drop-outs would have been flagged?"
+      },
+      "humanInLoop": [
+        {
+          "fr": "Aucune décision automatique : un responsable contacte l'étudiant",
+          "en": "No automatic decision: a person contacts the student"
+        },
+        {
+          "fr": "Données de la cellule d'écoute jamais intégrées",
+          "en": "Listening-service data never included"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Sensibilité des données (loi 09-08)",
+          "en": "Data sensitivity (law 09-08)"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer sur les 1res années, où le décrochage est le plus fréquent.",
+        "en": "Start with first-year students, where drop-out is most common."
+      }
+    },
+    "P04": {
+      "type": "automation",
+      "title": {
+        "fr": "Parcours candidat international",
+        "en": "International applicant journey"
+      },
+      "summary": {
+        "fr": "Un parcours en ligne dédié (équivalences, pièces, visa, logement) avec suivi automatique des étapes et réponses types.",
+        "en": "A dedicated online journey (equivalences, documents, visa, housing) with automatic step tracking and template answers."
+      },
+      "before": [
+        {
+          "fr": "Échanges e-mail longs et répétitifs",
+          "en": "Long, repetitive email threads"
+        },
+        {
+          "fr": "Étapes visa suivies à la main",
+          "en": "Visa steps tracked by hand"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Checklist en ligne par pays",
+          "en": "Online checklist per country"
+        },
+        {
+          "fr": "Relances automatiques des pièces",
+          "en": "Automatic document reminders"
+        },
+        {
+          "fr": "Statut visible par le candidat",
+          "en": "Status visible to the applicant"
+        }
+      ],
+      "tools": [
+        "Odoo portail candidature",
+        "n8n",
+        "WhatsApp Business API"
+      ],
+      "data": [
+        {
+          "fr": "Liste des pièces par pays",
+          "en": "Document list per country"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 40000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Délai admission → arrivée",
+            "en": "Admission → arrival time"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-30 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Tester avec 10 candidats sénégalais et ivoiriens de la prochaine campagne.",
+        "en": "Test with 10 Senegalese and Ivorian applicants in the next campaign."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Un conseiller valide chaque dossier complet",
+          "en": "An advisor approves every complete file"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Règles visa qui changent",
+          "en": "Changing visa rules"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer avec les 2 pays qui envoient le plus d'étudiants.",
+        "en": "Start with the 2 countries that send the most students."
+      }
+    },
+    "P16": {
+      "type": "automation",
+      "title": {
+        "fr": "Conventions de stage en ligne & signature électronique",
+        "en": "Online internship agreements & e-signature"
+      },
+      "summary": {
+        "fr": "L'étudiant saisit son stage dans le portail ; la convention est générée, signée en ligne par les 3 parties, et le suivi (évaluation, rapport) est automatique.",
+        "en": "The student enters the internship in the portal; the agreement is generated, signed online by all 3 parties, and follow-up (evaluation, report) is automatic."
+      },
+      "before": [
+        {
+          "fr": "Conventions Word remplies à la main",
+          "en": "Word agreements filled by hand"
+        },
+        {
+          "fr": "Signatures papier à courir",
+          "en": "Paper signatures to chase"
+        },
+        {
+          "fr": "Évaluations relancées par e-mail",
+          "en": "Evaluations chased by email"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Formulaire étudiant → convention PDF",
+          "en": "Student form → PDF agreement"
+        },
+        {
+          "fr": "Signature électronique 3 parties",
+          "en": "3-party e-signature"
+        },
+        {
+          "fr": "Rappels évaluation tuteur",
+          "en": "Tutor evaluation reminders"
+        }
+      ],
+      "tools": [
+        "Odoo portail",
+        "Odoo Sign",
+        "n8n"
+      ],
+      "data": [
+        {
+          "fr": "Modèle de convention, liste des tuteurs",
+          "en": "Agreement template, tutor list"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 40000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Délai demande → convention signée",
+            "en": "Request → signed agreement"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "< 3 jours",
+            "en": "< 3 days"
+          }
+        },
+        {
+          "name": {
+            "fr": "Heures Career Center / semaine",
+            "en": "Career Center hours / week"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-60 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "50 conventions de la session mai-juillet générées en parallèle : zéro erreur sur les champs obligatoires.",
+        "en": "50 May-July agreements generated in parallel: zero errors on mandatory fields."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Le Career Center valide chaque convention avant envoi aux entreprises",
+          "en": "Career Center approves each agreement before it goes to companies"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Entreprises qui refusent la signature électronique",
+          "en": "Companies refusing e-signature"
+        }
+      ],
+      "adoption": {
+        "fr": "Lancer pour la vague de stages de mai, la plus volumineuse.",
+        "en": "Launch for the May internship wave, the biggest one."
+      },
+      "buildVsBuy": {
+        "fr": "Odoo Sign est inclus dans Odoo Entreprise : à vérifier dans leur licence.",
+        "en": "Odoo Sign comes with Odoo Enterprise: check their licence."
+      }
+    },
+    "P26": {
+      "type": "automation",
+      "title": {
+        "fr": "Dossier d'accréditation alimenté en continu",
+        "en": "Always-ready accreditation file"
+      },
+      "summary": {
+        "fr": "Les données demandées par le Ministère (effectifs, enseignants, programmes, insertion) sont centralisées et mises à jour chaque mois ; les dossiers se génèrent depuis cette base.",
+        "en": "Data the ministry asks for (enrolment, faculty, programmes, placement) is centralised and refreshed monthly; files are generated from it."
+      },
+      "before": [
+        {
+          "fr": "Données recollectées à chaque demande",
+          "en": "Data re-collected for every request"
+        },
+        {
+          "fr": "Pics de travail avant les échéances",
+          "en": "Workload peaks before deadlines"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Base unique mise à jour mensuellement",
+          "en": "Single base refreshed monthly"
+        },
+        {
+          "fr": "Tableaux et annexes générés",
+          "en": "Tables and appendices generated"
+        },
+        {
+          "fr": "Historique des dossiers",
+          "en": "File history"
+        }
+      ],
+      "tools": [
+        "Odoo (exports)",
+        "Google Sheets",
+        "Claude API (rédaction)"
+      ],
+      "data": [
+        {
+          "fr": "Effectifs, CV enseignants, maquettes",
+          "en": "Enrolment, faculty CVs, curricula"
+        }
+      ],
+      "timelineWeeks": 5,
+      "priceMAD": 60000,
+      "runCostYearMAD": 10000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Jours de préparation par dossier",
+            "en": "Days to prepare a file"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-50 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Régénérer le dernier dossier déposé et comparer avec la version envoyée.",
+        "en": "Regenerate the last submitted file and compare with what was sent."
+      },
+      "humanInLoop": [
+        {
+          "fr": "La Responsable Qualité relit et signe chaque dossier",
+          "en": "Quality manager reviews and signs every file"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Exigences ministérielles qui évoluent",
+          "en": "Changing ministry requirements"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer avec le prochain renouvellement planifié.",
+        "en": "Start with the next scheduled renewal."
+      }
+    },
+    "P07": {
+      "type": "automation",
+      "title": {
+        "fr": "Inscription en ligne & paiement des frais",
+        "en": "Online enrolment & fee payment"
+      },
+      "summary": {
+        "fr": "Le candidat admis reçoit son offre chiffrée, accepte, paie les frais d'inscription en ligne et voit son compte étudiant créé automatiquement.",
+        "en": "The admitted candidate receives a priced offer, accepts, pays the registration fee online and gets a student account created automatically."
+      },
+      "before": [
+        {
+          "fr": "Conditions envoyées à la main",
+          "en": "Terms sent by hand"
+        },
+        {
+          "fr": "Paiement au guichet ou virement",
+          "en": "Payment at the desk or by transfer"
+        },
+        {
+          "fr": "Dossier étudiant ressaisi",
+          "en": "Student record re-keyed"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Offre chiffrée depuis le portail",
+          "en": "Priced offer from the portal"
+        },
+        {
+          "fr": "Paiement en ligne (CMI)",
+          "en": "Online payment (CMI)"
+        },
+        {
+          "fr": "Compte étudiant créé",
+          "en": "Student account created"
+        }
+      ],
+      "tools": [
+        "Odoo portail",
+        "CMI (paiement en ligne)",
+        "Odoo Facturation"
+      ],
+      "data": [
+        {
+          "fr": "Grille des frais par programme",
+          "en": "Fee grid per programme"
+        }
+      ],
+      "timelineWeeks": 4,
+      "priceMAD": 50000,
+      "runCostYearMAD": 12000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Taux admis → inscrits",
+            "en": "Admitted → enrolled rate"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "+5 pts"
+        },
+        {
+          "name": {
+            "fr": "Délai d'inscription",
+            "en": "Enrolment time"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "< 48 h"
+        }
+      ],
+      "evalPlan": {
+        "fr": "30 inscriptions de test de bout en bout avant la rentrée.",
+        "en": "30 end-to-end test enrolments before intake."
+      },
+      "humanInLoop": [
+        {
+          "fr": "La scolarité valide chaque inscription",
+          "en": "Registrar approves every enrolment"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Intégration du paiement CMI",
+          "en": "CMI payment integration"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer avec la formation continue, puis la rentrée de septembre.",
+        "en": "Start with continuing education, then the September intake."
+      }
+    },
+    "P27": {
+      "type": "process_fix",
+      "title": {
+        "fr": "Mise en conformité CNDP",
+        "en": "CNDP compliance"
+      },
+      "summary": {
+        "fr": "Recenser les traitements (candidats, étudiants, alumni, cellule d'écoute), compléter les déclarations CNDP et corriger la politique de confidentialité en ligne.",
+        "en": "List processing activities (applicants, students, alumni, listening service), complete CNDP filings and fix the online privacy policy."
+      },
+      "before": [
+        {
+          "fr": "Numéro CNDP laissé vide sur le site",
+          "en": "CNDP number left blank on the site"
+        },
+        {
+          "fr": "Traitements non recensés",
+          "en": "Processing not inventoried"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Registre des traitements",
+          "en": "Processing register"
+        },
+        {
+          "fr": "Déclarations déposées",
+          "en": "Filings submitted"
+        },
+        {
+          "fr": "Politique à jour et publiée",
+          "en": "Policy updated and published"
+        }
+      ],
+      "tools": [
+        "Modèles CNDP",
+        "Google Docs"
+      ],
+      "data": [
+        {
+          "fr": "Liste des outils et des données collectées",
+          "en": "List of tools and data collected"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 30000,
+      "runCostYearMAD": 5000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Traitements déclarés",
+            "en": "Processing filed"
+          },
+          "baseline": {
+            "fr": "aucun visible",
+            "en": "none visible"
+          },
+          "target": "100 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Revue par un juriste avant dépôt.",
+        "en": "Review by a lawyer before filing."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Le Directeur général signe les déclarations",
+          "en": "Managing director signs the filings"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Délais de traitement CNDP",
+          "en": "CNDP processing delays"
+        }
+      ],
+      "adoption": {
+        "fr": "À faire avant tout projet IA qui touche aux données des candidats.",
+        "en": "Do this before any AI project touching applicant data."
+      }
+    },
+    "P15": {
+      "type": "automation",
+      "title": {
+        "fr": "Attestations en libre-service",
+        "en": "Self-service certificates"
+      },
+      "summary": {
+        "fr": "L'étudiant télécharge ses attestations (scolarité, réussite) depuis son portail, générées et signées électroniquement.",
+        "en": "Students download their certificates (enrolment, success) from their portal, generated and e-signed."
+      },
+      "before": [
+        {
+          "fr": "Demande au guichet",
+          "en": "Request at the desk"
+        },
+        {
+          "fr": "Édition et signature manuelles",
+          "en": "Manual drafting and signature"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Bouton « Télécharger mon attestation »",
+          "en": "'Download my certificate' button"
+        },
+        {
+          "fr": "QR code de vérification",
+          "en": "Verification QR code"
+        }
+      ],
+      "tools": [
+        "Odoo portail étudiant",
+        "Odoo Sign"
+      ],
+      "data": [
+        {
+          "fr": "Statut d'inscription à jour",
+          "en": "Up-to-date enrolment status"
+        }
+      ],
+      "timelineWeeks": 2,
+      "priceMAD": 25000,
+      "runCostYearMAD": 6000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Demandes traitées au guichet",
+            "en": "Desk requests"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-80 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "100 attestations générées et vérifiées par la scolarité avant ouverture.",
+        "en": "100 certificates generated and checked by the registrar before launch."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Blocage automatique si dossier incomplet ou impayé",
+          "en": "Automatic hold if file incomplete or unpaid"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Fraude documentaire",
+          "en": "Document fraud"
+        }
+      ],
+      "adoption": {
+        "fr": "Ouvrir d'abord l'attestation de scolarité, la plus demandée.",
+        "en": "Open the enrolment certificate first, the most requested."
+      }
+    },
+    "P10": {
+      "type": "automation",
+      "title": {
+        "fr": "Planification optimisée & collecte intelligente des disponibilités",
+        "en": "Optimised scheduling & smart availability gathering"
+      },
+      "summary": {
+        "fr": "Les disponibilités et contraintes des enseignants sont collectées automatiquement (formulaire ou WhatsApp, réponses libres comprises), puis un moteur d'optimisation propose l'emploi du temps ; la Chargée de planification ajuste et publie.",
+        "en": "Teacher availability and constraints are gathered automatically (form or WhatsApp, free-text replies included), then an optimisation engine proposes the timetable; the scheduling officer adjusts and publishes."
+      },
+      "before": [
+        {
+          "fr": "Disponibilités collectées une par une",
+          "en": "Availability collected one teacher at a time"
+        },
+        {
+          "fr": "Emploi du temps construit à la main sur tableur",
+          "en": "Timetable built by hand in a spreadsheet"
+        },
+        {
+          "fr": "Chaque changement se répercute à la main",
+          "en": "Every change is propagated by hand"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Relances automatiques jusqu'à 100 % des disponibilités",
+          "en": "Automatic reminders until 100% of availability is in"
+        },
+        {
+          "fr": "Proposition d'emploi du temps sans conflit",
+          "en": "Clash-free timetable proposal"
+        },
+        {
+          "fr": "Changements recalculés et notifiés aux concernés",
+          "en": "Changes recalculated and sent to those affected"
+        }
+      ],
+      "tools": [
+        "n8n (déjà en place)",
+        "Moteur d'optimisation (OR-Tools)",
+        "Claude API (lecture des réponses libres)",
+        "Odoo v19 / application étudiante (publication)"
+      ],
+      "data": [
+        {
+          "fr": "Maquettes, groupes, salles",
+          "en": "Curricula, groups, rooms"
+        },
+        {
+          "fr": "Disponibilités des enseignants",
+          "en": "Teacher availability"
+        }
+      ],
+      "timelineWeeks": 6,
+      "priceMAD": 80000,
+      "runCostYearMAD": 15000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Heures de planification / semaine",
+            "en": "Scheduling hours / week"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-50 %"
+        },
+        {
+          "name": {
+            "fr": "Conflits salle / enseignant publiés",
+            "en": "Room / teacher clashes published"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "0"
+        },
+        {
+          "name": {
+            "fr": "Disponibilités reçues à J-15",
+            "en": "Availability received by D-15"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "100 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Reconstruire le semestre en cours avec le moteur : zéro conflit et au moins 90 % des créneaux identiques ou validés par la Chargée de planification.",
+        "en": "Rebuild the current semester with the engine: zero clashes and at least 90% of slots identical or approved by the scheduling officer."
+      },
+      "humanInLoop": [
+        {
+          "fr": "La Chargée de planification valide chaque publication",
+          "en": "The scheduling officer approves every publication"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Accès API Odoo à confirmer (le client dit ne pas en avoir) : publication par export sinon",
+          "en": "Odoo API access to confirm (client says there is none): publish via export otherwise"
+        },
+        {
+          "fr": "Contraintes implicites non écrites",
+          "en": "Unwritten implicit constraints"
+        }
+      ],
+      "adoption": {
+        "fr": "Une école d'abord (ingénierie, temps plein), puis le temps aménagé.",
+        "en": "One school first (engineering, full-time), then part-time."
+      },
+      "buildVsBuy": {
+        "fr": "Construire : n8n est déjà en place et la collecte intelligente est le cœur de la demande. Repli : un logiciel du marché (Hyperplanning, aSc) pour l'optimisation seule.",
+        "en": "Build: n8n is already in place and smart gathering is the core of the request. Fallback: an off-the-shelf tool (Hyperplanning, aSc) for the optimisation only."
+      },
+      "timing": {
+        "fr": "Prêt pour les emplois du temps du 2e semestre (janvier)",
+        "en": "Ready for the 2nd-semester timetables (January)"
+      }
+    },
+    "P32": {
+      "type": "automation",
+      "title": {
+        "fr": "Campagne de réinscription pilotée",
+        "en": "Managed re-enrolment campaign"
+      },
+      "summary": {
+        "fr": "Chaque étudiant reçoit son dossier de réinscription prérempli dans le portail ; les non-réinscrits sont relancés et signalés au responsable de filière avant l'été.",
+        "en": "Every student gets a pre-filled re-enrolment pack in the portal; those who haven't re-enrolled are chased and flagged to the programme lead before summer."
+      },
+      "before": [
+        {
+          "fr": "Réinscriptions au guichet en septembre",
+          "en": "Re-enrolment at the desk in September"
+        },
+        {
+          "fr": "Non-réinscrits découverts à la rentrée",
+          "en": "Non-returners discovered at intake"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Dossier prérempli en mai-juin",
+          "en": "Pre-filled pack in May-June"
+        },
+        {
+          "fr": "Relances automatiques",
+          "en": "Automatic reminders"
+        },
+        {
+          "fr": "Liste des non-réinscrits pour appel",
+          "en": "List of non-returners to call"
+        }
+      ],
+      "tools": [
+        "Odoo portail étudiant",
+        "Odoo Facturation",
+        "n8n"
+      ],
+      "data": [
+        {
+          "fr": "Résultats, soldes, coordonnées",
+          "en": "Results, balances, contact details"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 40000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Taux de réinscription",
+            "en": "Re-enrolment rate"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "+0,5 pt",
+            "en": "+0.5 pt"
+          }
+        },
+        {
+          "name": {
+            "fr": "Réinscriptions faites avant le 31 juillet",
+            "en": "Re-enrolments done by 31 July"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "80 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Campagne test sur une promotion ; comparer au taux de l'année précédente.",
+        "en": "Test campaign on one cohort; compare with last year's rate."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Le responsable de filière appelle chaque non-réinscrit",
+          "en": "Programme lead calls every non-returner"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Données de solde non à jour",
+          "en": "Balances not up to date"
+        }
+      ],
+      "adoption": {
+        "fr": "Lancer en mai pour la rentrée suivante.",
+        "en": "Launch in May for the following intake."
+      },
+      "timing": {
+        "fr": "Mai-juillet, avant la rentrée",
+        "en": "May-July, before intake"
+      }
+    },
+    "P05": {
+      "type": "automation",
+      "title": {
+        "fr": "Contrôle des pièces par l'OCR d'Odoo & relances automatiques",
+        "en": "Document checks with Odoo OCR & automatic reminders"
+      },
+      "summary": {
+        "fr": "On teste d'abord l'OCR d'Odoo v19 sur les pièces de candidature ; s'il suffit, chaque pièce est lue et contrôlée au dépôt, les pièces manquantes sont relancées et seuls les dossiers complets vont au jury.",
+        "en": "First test Odoo v19's OCR on application documents; if it is good enough, each document is read and checked on upload, missing items are chased and only complete files go to the panel."
+      },
+      "before": [
+        {
+          "fr": "Vérification manuelle de chaque pièce",
+          "en": "Every document checked by hand"
+        },
+        {
+          "fr": "Relances une par une",
+          "en": "One-by-one chasing"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Pièces lues et contrôlées au dépôt",
+          "en": "Documents read and checked on upload"
+        },
+        {
+          "fr": "Relances J+2, J+5",
+          "en": "Reminders D+2, D+5"
+        },
+        {
+          "fr": "Tableau des dossiers complets",
+          "en": "Complete-files board"
+        }
+      ],
+      "tools": [
+        "Odoo v19 (OCR / IA documentaire)",
+        "n8n (déjà en place)"
+      ],
+      "data": [
+        {
+          "fr": "Liste des pièces par parcours",
+          "en": "Document list per path"
+        },
+        {
+          "fr": "20 dossiers réels pour le test OCR",
+          "en": "20 real files for the OCR test"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 45000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Délai dépôt → dossier complet",
+            "en": "Filing → complete file"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "< 5 jours",
+            "en": "< 5 days"
+          }
+        },
+        {
+          "name": {
+            "fr": "Pièces lues correctement par l'OCR",
+            "en": "Documents read correctly by OCR"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "≥ 95 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Test OCR sur 20 dossiers réels, puis rejouer 50 dossiers de la dernière campagne : aucun dossier incomplet transmis au jury.",
+        "en": "OCR test on 20 real files, then replay 50 files from the last campaign: no incomplete file reaches the panel."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Les Admissions valident chaque dossier avant le jury",
+          "en": "Admissions approve each file before the panel"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "L'OCR d'Odoo envoie les pièces aux serveurs d'Odoo hors du Maroc : CNDP d'abord",
+          "en": "Odoo OCR sends documents to Odoo's servers outside Morocco: CNDP first"
+        },
+        {
+          "fr": "Pièces atypiques (diplômes étrangers)",
+          "en": "Unusual documents (foreign degrees)"
+        }
+      ],
+      "adoption": {
+        "fr": "Démarrer avec les admissions parallèles Bac+2/+3.",
+        "en": "Start with Bac+2/+3 parallel admissions."
+      },
+      "buildVsBuy": {
+        "fr": "Utiliser d'abord ce qu'Odoo v19 fait déjà ; n'ajouter un outil que si le test OCR échoue.",
+        "en": "Use what Odoo v19 already does first; add a tool only if the OCR test fails."
+      },
+      "requires": [
+        "P27"
+      ],
+      "timing": {
+        "fr": "Avant la campagne de printemps",
+        "en": "Before the spring campaign"
+      }
+    },
+    "P35": {
+      "type": "ai_agent",
+      "title": {
+        "fr": "Assistant étudiant dans l'application (RAG)",
+        "en": "In-app student assistant (RAG)"
+      },
+      "summary": {
+        "fr": "Un assistant dans l'application répond aux questions des étudiants à partir des documents de l'école (règlement, calendrier, procédures, emplois du temps) et oriente vers le bon service quand il ne sait pas.",
+        "en": "An in-app assistant answers student questions from the school's own documents (rules, calendar, procedures, timetables) and routes to the right office when it doesn't know."
+      },
+      "before": [
+        {
+          "fr": "Questions répétitives au guichet et au téléphone",
+          "en": "Repetitive questions at the desk and by phone"
+        },
+        {
+          "fr": "Réponses différentes selon l'interlocuteur",
+          "en": "Different answers depending on who replies"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Réponse immédiate avec la source citée",
+          "en": "Instant answer quoting its source"
+        },
+        {
+          "fr": "Orientation vers le bon service sinon",
+          "en": "Routed to the right office otherwise"
+        },
+        {
+          "fr": "Questions sans réponse remontées chaque semaine",
+          "en": "Unanswered questions reported weekly"
+        }
+      ],
+      "tools": [
+        "Claude API",
+        "Base documentaire (RAG)",
+        "n8n (déjà en place)",
+        "Application étudiante"
+      ],
+      "data": [
+        {
+          "fr": "Règlement, calendrier, procédures, emplois du temps",
+          "en": "Rules, calendar, procedures, timetables"
+        }
+      ],
+      "timelineWeeks": 5,
+      "priceMAD": 70000,
+      "runCostYearMAD": 15000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Questions traitées sans intervention",
+            "en": "Questions answered without staff"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "≥ 60 %"
+        },
+        {
+          "name": {
+            "fr": "Réponses exactes (échantillon hebdomadaire)",
+            "en": "Correct answers (weekly sample)"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "≥ 95 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "200 vraies questions d'étudiants rejouées : 95 % de réponses exactes avec source, zéro réponse inventée sur les notes ou les frais.",
+        "en": "Replay 200 real student questions: 95% correct answers with a source, no invented answer on grades or fees."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Notes, soldes et cas individuels toujours renvoyés à la Scolarité",
+          "en": "Grades, balances and individual cases always routed to the registrar"
+        },
+        {
+          "fr": "Relecture hebdomadaire de 20 conversations",
+          "en": "Weekly review of 20 conversations"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Questions des étudiants envoyées hors du Maroc (API Claude) : CNDP d'abord",
+          "en": "Student questions sent outside Morocco (Claude API): CNDP first"
+        },
+        {
+          "fr": "Documents de référence pas à jour",
+          "en": "Reference documents out of date"
+        }
+      ],
+      "adoption": {
+        "fr": "Une promotion pilote pendant 3 semaines, puis toute l'école.",
+        "en": "One pilot cohort for 3 weeks, then the whole school."
+      },
+      "buildVsBuy": {
+        "fr": "Construire : l'intérêt est la base documentaire propre à HESTIM et l'intégration à son application.",
+        "en": "Build: the value is HESTIM's own document base and the link to its app."
+      },
+      "requires": [
+        "P27"
+      ],
+      "timing": {
+        "fr": "Au début du 2e semestre",
+        "en": "At the start of the 2nd semester"
+      }
+    },
+    "P33": {
+      "type": "process_fix",
+      "title": {
+        "fr": "Grille écrite des remises & validation tracée",
+        "en": "Written discount grid & tracked approval"
+      },
+      "summary": {
+        "fr": "Une grille unique des bourses et réductions (mérite, fratrie, paiement anticipé), appliquée par un formulaire qui calcule la remise et la fait valider par la DAF avant l'échéancier.",
+        "en": "One written grid for scholarships and discounts (merit, siblings, early payment), applied through a form that computes the discount and gets finance approval before the payment plan."
+      },
+      "before": [
+        {
+          "fr": "Remises négociées au cas par cas",
+          "en": "Discounts negotiated case by case"
+        },
+        {
+          "fr": "Pas de trace de qui a accordé quoi",
+          "en": "No record of who granted what"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Grille unique publiée en interne",
+          "en": "One grid published internally"
+        },
+        {
+          "fr": "Remise calculée et validée par la DAF",
+          "en": "Discount computed and approved by finance"
+        },
+        {
+          "fr": "Suivi des remises dans Metabase",
+          "en": "Discounts tracked in Metabase"
+        }
+      ],
+      "tools": [
+        "Odoo v19 (formulaire)",
+        "n8n (déjà en place)",
+        "Metabase (déjà en place)"
+      ],
+      "data": [
+        {
+          "fr": "Remises accordées l'an dernier",
+          "en": "Last year's discounts"
+        }
+      ],
+      "timelineWeeks": 3,
+      "priceMAD": 35000,
+      "runCostYearMAD": 6000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Remises hors grille",
+            "en": "Discounts outside the grid"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "0"
+        },
+        {
+          "name": {
+            "fr": "Montant total des remises",
+            "en": "Total discount amount"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": {
+            "fr": "suivi mensuel",
+            "en": "tracked monthly"
+          }
+        }
+      ],
+      "evalPlan": {
+        "fr": "Rejouer les remises de l'an dernier avec la grille : écarts listés et arbitrés par la DAF avant mise en service.",
+        "en": "Replay last year's discounts through the grid: differences listed and decided by finance before go-live."
+      },
+      "humanInLoop": [
+        {
+          "fr": "La DAF valide chaque remise",
+          "en": "Finance approves every discount"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Résistance des conseillers habitués à négocier",
+          "en": "Pushback from advisors used to negotiating"
+        }
+      ],
+      "adoption": {
+        "fr": "Appliquer d'abord aux nouvelles inscriptions de la prochaine campagne.",
+        "en": "Apply first to new enrolments in the next campaign."
+      },
+      "timing": {
+        "fr": "Avant la campagne d'admission de printemps",
+        "en": "Before the spring admissions campaign"
+      }
+    },
+    "P34": {
+      "type": "process_fix",
+      "title": {
+        "fr": "Étude d'opportunité & dossier de lancement accélérés",
+        "en": "Faster opportunity study & launch file"
+      },
+      "summary": {
+        "fr": "Un gabarit unique (demande marché, maquette, budget, dossier ministère) et une veille des offres d'emploi par filière réduisent le délai entre l'idée et la première promotion.",
+        "en": "One template (market demand, curriculum, budget, ministry file) and job-ad monitoring per field shorten the time from idea to first intake."
+      },
+      "before": [
+        {
+          "fr": "Dossiers construits à chaque fois depuis zéro",
+          "en": "Files built from scratch each time"
+        }
+      ],
+      "after": [
+        {
+          "fr": "Gabarit de dossier réutilisable",
+          "en": "Reusable file template"
+        },
+        {
+          "fr": "Veille emploi mensuelle par filière",
+          "en": "Monthly job-ad watch per field"
+        },
+        {
+          "fr": "Rédaction assistée des annexes",
+          "en": "Assisted drafting of appendices"
+        }
+      ],
+      "tools": [
+        "Google Docs",
+        "Claude API (rédaction)"
+      ],
+      "data": [
+        {
+          "fr": "Maquettes existantes, données d'insertion",
+          "en": "Existing curricula, placement data"
+        }
+      ],
+      "timelineWeeks": 5,
+      "priceMAD": 50000,
+      "runCostYearMAD": 8000,
+      "kpis": [
+        {
+          "name": {
+            "fr": "Délai idée → dépôt du dossier",
+            "en": "Idea → file submitted"
+          },
+          "baseline": {
+            "fr": "à mesurer (sem. 1)",
+            "en": "to measure (week 1)"
+          },
+          "target": "-30 %"
+        }
+      ],
+      "evalPlan": {
+        "fr": "Préparer le prochain dossier avec le gabarit et comparer le temps passé.",
+        "en": "Prepare the next file with the template and compare time spent."
+      },
+      "humanInLoop": [
+        {
+          "fr": "Le Conseil scientifique valide le contenu",
+          "en": "Scientific Council approves the content"
+        }
+      ],
+      "risks": [
+        {
+          "fr": "Calendrier ministériel",
+          "en": "Ministry calendar"
+        }
+      ],
+      "adoption": {
+        "fr": "Utiliser pour le prochain Executive Master.",
+        "en": "Use for the next executive master."
+      }
+    }
+  },
+  "inventories": {
+    "systems": [
+      {
+        "name": "Odoo v19",
+        "use": {
+          "fr": "Site web, portail de candidature, portails étudiant et enseignant ; un utilisateur informatique y a accès ; pas d'API selon le client (à préciser)",
+          "en": "Website, application portal, student and teacher portals; an IT user has access; no API according to the client (to clarify)"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "n8n",
+        "use": {
+          "fr": "Déjà en place : rapports de pointage (salaires, congés), marketing, scolarité, demandes de documents",
+          "en": "Already in use: clock-in reports (payroll, leave), marketing, registrar, document requests"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "Metabase",
+        "use": {
+          "fr": "Tableaux de bord",
+          "en": "Dashboards"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "Supabase",
+        "use": {
+          "fr": "Données marketing",
+          "en": "Marketing data"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "ZKBio",
+        "use": {
+          "fr": "Pointage du personnel",
+          "en": "Staff clock-in"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "ChatGPT",
+        "use": {
+          "fr": "Utilisé à l'inscription (usage à préciser)",
+          "en": "Used for enrolment (use to clarify)"
+        },
+        "badge": "client",
+        "source": "client-call"
+      },
+      {
+        "name": "Canva / CapCut",
+        "use": {
+          "fr": "Création de contenus",
+          "en": "Content creation"
+        },
+        "badge": "fact",
+        "source": "s16"
+      },
+      {
+        "name": "Excel / PowerPoint",
+        "use": {
+          "fr": "Tableaux de suivi marketing",
+          "en": "Marketing tracking sheets"
+        },
+        "badge": "fact",
+        "source": "s16"
+      },
+      {
+        "name": "alumni.hestim.ma",
+        "use": {
+          "fr": "Réseau des lauréats",
+          "en": "Graduate network"
+        },
+        "badge": "fact",
+        "source": "s22"
+      }
+    ],
+    "stakeholders": [
+      {
+        "role": "Fondateur & Directeur général",
+        "processes": [
+          "P26",
+          "P29"
+        ]
+      },
+      {
+        "role": "Directeur du Développement",
+        "processes": [
+          "P01",
+          "P02",
+          "P05",
+          "P18"
+        ],
+        "champion": true
+      },
+      {
+        "role": "Directrice administrative et financière",
+        "processes": [
+          "P08",
+          "P09",
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "role": "Responsable Qualité & RSE",
+        "processes": [
+          "P26",
+          "P28"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "text": {
+        "fr": "Nombre d'étudiants par programme et taux de réussite",
+        "en": "Students per programme and pass rates"
+      },
+      "howToClose": {
+        "fr": "Tableau des effectifs 2026-2027 (scolarité)",
+        "en": "2026-2027 enrolment table (registrar)"
+      }
+    },
+    {
+      "text": {
+        "fr": "Volume de demandes, de candidatures et taux de conversion",
+        "en": "Lead and application volumes, conversion rates"
+      },
+      "howToClose": {
+        "fr": "Export du CRM / portail Odoo sur 12 mois",
+        "en": "12-month export from the Odoo CRM / portal"
+      }
+    },
+    {
+      "text": {
+        "fr": "Grille des frais, échéanciers et taux d'impayés",
+        "en": "Fee schedule, payment plans and arrears rate"
+      },
+      "howToClose": {
+        "fr": "Balance âgée des frais de scolarité (DAF)",
+        "en": "Aged tuition receivables (finance)"
+      }
+    },
+    {
+      "text": {
+        "fr": "Modules Odoo utilisés au-delà du site et des portails",
+        "en": "Odoo modules used beyond the website and portals"
+      },
+      "howToClose": {
+        "fr": "15 minutes avec le responsable informatique",
+        "en": "15 minutes with the IT lead"
+      }
+    },
+    {
+      "text": {
+        "fr": "Outil utilisé pour les emplois du temps",
+        "en": "Tool used for timetables"
+      },
+      "howToClose": {
+        "fr": "Démonstration par la Chargée de planification",
+        "en": "Walkthrough by the scheduling officer"
+      }
+    },
+    {
+      "text": {
+        "fr": "Numéro d'autorisation CNDP",
+        "en": "CNDP authorisation number"
+      },
+      "howToClose": {
+        "fr": "Vérifier le récépissé CNDP et compléter la politique",
+        "en": "Check the CNDP receipt and complete the policy"
+      }
+    },
+    {
+      "text": {
+        "fr": "Accès API à Odoo v19 : « pas d'API » selon le client, alors que n8n échange déjà avec Odoo",
+        "en": "API access to Odoo v19: 'no API' according to the client, yet n8n already exchanges data with Odoo"
+      },
+      "howToClose": {
+        "fr": "15 minutes avec l'utilisateur informatique : hébergement (Odoo Online, Odoo.sh, serveur), offre, clé API d'un utilisateur technique",
+        "en": "15 minutes with the IT user: hosting (Odoo Online, Odoo.sh, own server), plan, API key for a technical user"
+      }
+    },
+    {
+      "text": {
+        "fr": "OCR d'Odoo v19 sur les pièces de candidature",
+        "en": "Odoo v19 OCR on application documents"
+      },
+      "howToClose": {
+        "fr": "Tester 20 dossiers réels dans Odoo",
+        "en": "Test 20 real files in Odoo"
+      }
+    }
+  ],
+  "flow": {
+    "spine": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R8"
+    ],
+    "branches": [
+      "R7",
+      "R9"
+    ],
+    "label": {
+      "fr": "Parcours étudiant",
+      "en": "Student journey"
+    },
+    "lead": {
+      "fr": "Chaque point est un étudiant qui traverse l'école. Là où ça ralentit, c'est là que ça coince.",
+      "en": "Each dot is a student moving through the school. Where it slows down is where it gets stuck."
+    }
+  },
+  "call": {
+    "validate": [
+      "P10",
+      "P35",
+      "P02",
+      "P05",
+      "P07",
+      "P09",
+      "P32",
+      "P33"
+    ]
+  },
+  "nextSteps": {
+    "offer": {
+      "fr": "Pilote de 6 semaines sur le chantier n°1, au forfait, avec des objectifs mesurés avant / après.",
+      "en": "6-week fixed-fee pilot on project #1, with before/after measured targets."
+    },
+    "phases": [
+      {
+        "name": {
+          "fr": "Mesure de référence",
+          "en": "Baseline"
+        },
+        "weeks": 1
+      },
+      {
+        "name": {
+          "fr": "Construction",
+          "en": "Build"
+        },
+        "weeks": 3
+      },
+      {
+        "name": {
+          "fr": "Pilote & évaluations",
+          "en": "Pilot & evals"
+        },
+        "weeks": 2
+      },
+      {
+        "name": {
+          "fr": "Déploiement & passation",
+          "en": "Rollout & handover"
+        },
+        "weeks": 2
+      }
+    ],
+    "auditFeeMAD": 15000,
+    "auditCredited": true
+  }
+}

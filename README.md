@@ -2,13 +2,20 @@
 
 The home of every agent Fissa builds. Each client or initiative gets one **project** under
 `projects/`. Inside a project, each **agent** is a self-contained folder that can be run, tested
-and deployed on its own.
+and deployed on its own. Fissa's reusable methods, such as the client audit, live as **skills**
+under `skills/`.
 
 ## Projects
 
-| Project | Client | Agents | Status |
-|---|---|---|---|
-| [`hestim`](projects/hestim/) | HESTIM (higher education, Morocco) | none yet | Setup |
+| Project | Client | Audit | Agents | Status |
+|---|---|---|---|---|
+| [`hestim`](projects/hestim/) | HESTIM (higher education, Morocco) | [2026-11-26](projects/hestim/audit/) | none yet | Setup |
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [`fissa-audit`](skills/fissa-audit/) | Operational audit: map a client's processes, score automation opportunities, build the walkthrough page for the client call |
 
 ## Layout
 
@@ -17,9 +24,12 @@ fissa-agents/
 ├── README.md              # this index
 ├── CONVENTIONS.md         # how projects and agents are structured, named and shipped
 ├── CLAUDE.md              # instructions for AI coding sessions working in this repo
+├── skills/                # Fissa's reusable methods (Claude Code skills)
+│   └── fissa-audit/       # the client audit engine
 ├── projects/
 │   └── <client>/          # one folder per client or initiative
 │       ├── README.md      # client, scope, agents, status, go-live checklist
+│       ├── audit/         # audit data + built audit page (from skills/fissa-audit)
 │       ├── knowledge/     # client facts shared by all its agents
 │       ├── docs/          # briefs, specs, decisions
 │       └── agents/

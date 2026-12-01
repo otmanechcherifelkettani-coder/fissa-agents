@@ -12,11 +12,24 @@ folder and find their way around.
 - **Branches** use `<project>/<short-description>`: `hestim/admissions-agent-v1`.
 - **Commits** start with the project in brackets when they touch one: `[hestim] Add fee FAQ to knowledge base`.
 
+## Skills
+
+A **skill** is a reusable Fissa method that works for any client, such as the audit. Skills live
+in `skills/<skill-name>/`, each with a `SKILL.md`. Claude Code loads them through `.claude/skills/`,
+which points to `skills/`.
+
+- **Method in the skill, results in the project.** A skill holds the engine, templates and
+  instructions. What it produces for a client (data, built pages, reports) goes in that client's
+  project folder.
+- **No client data in a skill.** If a skill needs an example, point to a real project.
+- **Generated files are never edited by hand.** Change the inputs or the skill, then rebuild.
+
 ## Project folder
 
 ```
 projects/<client>/
 ├── README.md      # required: client, scope, agents table, status, go-live checklist
+├── audit/         # audit-data.json + built audit page (skills/fissa-audit)
 ├── knowledge/     # client facts, the single source of truth for all its agents
 ├── docs/          # briefs, specs, decisions, meeting notes
 └── agents/        # one subfolder per agent
